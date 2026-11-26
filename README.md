@@ -38,28 +38,7 @@ It keeps the full server workflow in one app: setup, start/stop, monitoring, mod
 <summary>Run from source (Python)</summary>
 
 ### Linux
-
-1. Install GTK4/libadwaita and PyGObject system packages.
-2. Install Python dependencies:
-
-```bash
-python3 -m pip install requests psutil Pillow
-```
-
-3. Run Hosty from the repository root:
-
-```bash
-PYTHONPATH=src python3 -m hosty
-```
-
-To install Hosty into a local prefix instead:
-
-```bash
-meson setup build --prefix="$HOME/.local"
-meson compile -C build
-meson install -C build
-"$HOME/.local/bin/hosty"
-```
+You can clone this project and run it using [GNOME Builder](https://apps.gnome.org/Builder/).
 
 ### Windows
 
