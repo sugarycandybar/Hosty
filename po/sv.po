@@ -1,0 +1,4494 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the hosty package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: hosty\n"
+"Report-Msgid-Bugs-To: https://github.com/sugarycandybar/Hosty/issues\n"
+"POT-Creation-Date: 2026-11-02 23:36-0500\n"
+"PO-Revision-Date: 2026-12-29 07:04+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/hosty/hosty/sv/>"
+"\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+#: src/hosty/gtk_ui/application.py:317
+msgid "Server created"
+msgstr "Server skapad"
+
+#: src/hosty/gtk_ui/application.py:397
+msgid "Rename Server"
+msgstr "Byt namn på server"
+
+#: src/hosty/gtk_ui/application.py:398
+msgid "Enter a new name for the server:"
+msgstr "Ange ett nytt namn för servern:"
+
+#: src/hosty/gtk_ui/application.py:399 src/hosty/gtk_ui/application.py:460
+#: src/hosty/gtk_ui/dialogs/create_server.py:84
+#: src/hosty/gtk_ui/dialogs/create_server.py:784
+#: src/hosty/gtk_ui/dialogs/create_server.py:798
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:53
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:74
+#: src/hosty/gtk_ui/dialogs/preferences.py:351
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:241
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:269
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:757
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:779
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1605
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:283
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:258
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:918
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1046
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2004
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2225
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:270
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:324
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:381
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1352
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1560
+#: src/hosty/gtk_ui/views/properties_view.py:533
+#: src/hosty/gtk_ui/views/properties_view.py:784
+#: src/hosty/gtk_ui/views/properties_view.py:1173
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/hosty/gtk_ui/application.py:400
+msgid "Rename"
+msgstr "Byt namn"
+
+#: src/hosty/gtk_ui/application.py:423
+#, python-brace-format
+msgid "Server renamed to \"{}\""
+msgstr "Servern fick namnet \"{}\""
+
+#: src/hosty/gtk_ui/application.py:441
+msgid "Server icon updated"
+msgstr "Serverikonen uppdaterades"
+
+#: src/hosty/gtk_ui/application.py:454
+msgid "Delete Server?"
+msgstr "Ta bort servern?"
+
+#: src/hosty/gtk_ui/application.py:456
+#, python-brace-format
+msgid ""
+"Are you sure you want to delete \"{}\"?\n"
+"\n"
+"{}"
+msgstr ""
+"Vill du verkligen ta bort \"{}\"?\n"
+"\n"
+"{}"
+
+#: src/hosty/gtk_ui/application.py:457
+msgid "All server files will be permanently deleted."
+msgstr "Alla serverfiler raderas permanent."
+
+#: src/hosty/gtk_ui/application.py:461
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:758
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:259
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:919
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2005
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2226
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:382
+#: src/hosty/gtk_ui/views/sidebar.py:368
+msgid "Delete"
+msgstr "Ta bort"
+
+#: src/hosty/gtk_ui/application.py:483
+#, python-brace-format
+msgid "Server \"{}\" restored"
+msgstr "Servern \"{}\" återställdes"
+
+#: src/hosty/gtk_ui/application.py:485
+msgid "Could not restore deleted server"
+msgstr "Kunde inte återställa den borttagna servern"
+
+#: src/hosty/gtk_ui/application.py:497
+#, python-brace-format
+msgid "Server \"{}\" deleted"
+msgstr "Servern \"{}\" togs bort"
+
+#: src/hosty/gtk_ui/application.py:498
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:396
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:438
+#: src/hosty/gtk_ui/views/files/main_view.py:747
+msgid "Undo"
+msgstr "Ångra"
+
+#: src/hosty/gtk_ui/window.py:44 src/hosty/gtk_ui/views/welcome_view.py:32
+#: data/io.github.sugarycandybar.Hosty.desktop.in:3
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:4
+msgid "Hosty"
+msgstr "Hosty"
+
+#: src/hosty/gtk_ui/window.py:105 src/hosty/gtk_ui/window.py:110
+msgid "Toggle Sidebar"
+msgstr "Visa eller dölj sidopanelen"
+
+#: src/hosty/gtk_ui/window.py:170
+msgid "Server running"
+msgstr "Servern körs"
+
+#: src/hosty/gtk_ui/window.py:172 src/hosty/gtk_ui/window.py:302
+msgid "Server not running"
+msgstr "Servern körs inte"
+
+#: src/hosty/gtk_ui/window.py:251
+msgid "Minecraft server is running"
+msgstr "Minecraft-servern körs"
+
+#. Translators: status text showing how many servers are running
+#: src/hosty/gtk_ui/window.py:299
+#, python-brace-format
+msgid "{count} server running"
+msgid_plural "{count} servers running"
+msgstr[0] "{count} server körs"
+msgstr[1] "{count} servrar körs"
+
+#: src/hosty/gtk_ui/window.py:444
+#, python-brace-format
+msgid "Auto backup created: {}"
+msgstr "Automatisk säkerhetskopia skapad: {}"
+
+#: src/hosty/gtk_ui/window.py:446
+#, python-brace-format
+msgid "Auto backup skipped: {}"
+msgstr "Automatisk säkerhetskopiering hoppades över: {}"
+
+#: src/hosty/gtk_ui/dialogs/about.py:23
+msgid ""
+"A modern application for creating, running, and managing modded Minecraft "
+"servers with ease."
+msgstr ""
+"Ett modernt program för att enkelt skapa, köra och hantera moddade Minecraft-"
+"servrar."
+
+#: src/hosty/gtk_ui/dialogs/about.py:27
+msgid "Translations"
+msgstr "Översättningar"
+
+#: src/hosty/gtk_ui/dialogs/about.py:29
+msgid "Acknowledgements"
+msgstr "Tack till"
+
+#: src/hosty/gtk_ui/dialogs/about.py:38
+msgid "View specs and stress test hardware"
+msgstr "Visa specifikationer och stresstesta maskinvaran"
+
+#: src/hosty/gtk_ui/dialogs/about.py:39
+msgid "Create and manage network tunnels"
+msgstr "Skapa och hantera nätverkstunnlar"
+
+#: src/hosty/gtk_ui/dialogs/add_playit_tunnel.py:35
+#: src/hosty/gtk_ui/views/connect/main_view.py:120
+msgid "Add tunnel"
+msgstr "Lägg till tunnel"
+
+#: src/hosty/gtk_ui/dialogs/add_playit_tunnel.py:44
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:53
+#: src/hosty/gtk_ui/dialogs/managed_mods.py:98
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1118
+msgid "Close"
+msgstr "Stäng"
+
+#: src/hosty/gtk_ui/dialogs/add_playit_tunnel.py:54
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:242
+msgid "Add"
+msgstr "Lägg till"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:40
+msgid "Lithium"
+msgstr "Lithium"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:41
+msgid "FerriteCore"
+msgstr "FerriteCore"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:42
+msgid "Concurrent Chunk Management Engine"
+msgstr "Concurrent Chunk Management Engine"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:43
+msgid "Fast Noise"
+msgstr "Fast Noise"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:44
+msgid "Very Many Players"
+msgstr "Very Many Players"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:45
+msgid "ScalableLux"
+msgstr "ScalableLux"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:46
+msgid "Krypton"
+msgstr "Krypton"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:47
+msgid "ModernFix"
+msgstr "ModernFix"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:78
+#: src/hosty/gtk_ui/views/welcome_view.py:58
+msgid "Create Server"
+msgstr "Skapa server"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:85
+#: src/hosty/gtk_ui/dialogs/create_server.py:786
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:75
+#: src/hosty/gtk_ui/views/properties_view.py:534
+#: src/hosty/gtk_ui/views/properties_view.py:785
+msgid "Next"
+msgstr "Nästa"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:122
+msgid "Server Info"
+msgstr "Serverinformation"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:125
+msgid "Server Name"
+msgstr "Servernamn"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:126
+msgid "My Server"
+msgstr "Min server"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:132
+msgid "Server Icon"
+msgstr "Serverikon"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:139
+msgid "Choose server icon"
+msgstr "Välj serverikon"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:142
+#: src/hosty/gtk_ui/dialogs/create_server.py:213
+#: src/hosty/gtk_ui/dialogs/create_server.py:727
+#: src/hosty/gtk_ui/dialogs/create_server.py:765
+msgid "(None)"
+msgstr "(Ingen)"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:149
+msgid "Remove icon"
+msgstr "Ta bort ikon"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:158
+msgid "World defaults"
+msgstr "Standardvärden för världen"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:163
+msgid "Hardcore"
+msgstr "Hardcore"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:166
+#: src/hosty/gtk_ui/views/properties_view.py:117
+msgid "Difficulty"
+msgstr "Svårighetsgrad"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:181
+msgid "Default gamemode"
+msgstr "Standardspelläge"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:192
+msgid "World type"
+msgstr "Världstyp"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:200
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:99
+msgid "World Seed"
+msgstr "Världsfrö"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:206
+msgid "Import world folder"
+msgstr "Importera världsmapp"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:210
+msgid "Choose world folder"
+msgstr "Välj världsmapp"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:221
+msgid "Remove imported world"
+msgstr "Ta bort importerad värld"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:237
+#: src/hosty/gtk_ui/views/properties_view.py:544
+msgid "Runtime"
+msgstr "Körmiljö"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:242
+#: src/hosty/gtk_ui/views/properties_view.py:551
+msgid "Mod loader"
+msgstr "Moddladdare"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:249
+#: src/hosty/gtk_ui/views/properties_view.py:562
+msgid "Base platform"
+msgstr "Grundplattform"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:250
+msgid "Mod loader Arclight runs on"
+msgstr "Moddladdaren som Arclight körs på"
+
+#. Platforms still loading; _on_platforms_resolved refreshes builds.
+#: src/hosty/gtk_ui/dialogs/create_server.py:251
+#: src/hosty/gtk_ui/dialogs/create_server.py:257
+#: src/hosty/gtk_ui/dialogs/create_server.py:268
+#: src/hosty/gtk_ui/dialogs/create_server.py:440
+#: src/hosty/gtk_ui/dialogs/create_server.py:497
+#: src/hosty/gtk_ui/dialogs/create_server.py:501
+#: src/hosty/gtk_ui/views/properties_view.py:547
+#: src/hosty/gtk_ui/views/properties_view.py:575
+#: src/hosty/gtk_ui/views/properties_view.py:666
+msgid "Loading..."
+msgstr "Läser in..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:259
+#: src/hosty/gtk_ui/views/properties_view.py:547
+msgid "Minecraft version"
+msgstr "Minecraft-version"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:267
+#: src/hosty/gtk_ui/views/properties_view.py:574
+msgid "Loader version"
+msgstr "Laddarversion"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:276
+#: src/hosty/gtk_ui/views/properties_view.py:150
+msgid "Java Version"
+msgstr "Java-version"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:277
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:28
+#: src/hosty/gtk_ui/views/properties_view.py:582
+msgid "Detecting..."
+msgstr "Identifierar..."
+
+#. ===== Resources (Hosty - not in server.properties) =====
+#: src/hosty/gtk_ui/dialogs/create_server.py:287
+#: src/hosty/gtk_ui/views/properties_view.py:126
+msgid "Resources"
+msgstr "Resurser"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:298
+msgid "RAM (MB)"
+msgstr "RAM (MB)"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:299
+msgid "Memory allocated to the server"
+msgstr "Minne som tilldelas servern"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:307
+msgid "Optional setup"
+msgstr "Valfri konfiguration"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:310
+msgid "Install server-optimising mods"
+msgstr "Installera serveroptimerande moddar"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:311
+msgid "Installs compatible performance mods"
+msgstr "Installerar kompatibla prestandamoddar"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:324
+msgid "Creating Server"
+msgstr "Skapar server"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:325
+msgid "Preparing..."
+msgstr "Förbereder..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:375
+#: src/hosty/gtk_ui/views/properties_view.py:618
+#: src/hosty/gtk_ui/views/properties_view.py:853
+msgid "No versions found"
+msgstr "Inga versioner hittades"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:475
+msgid "No platforms available"
+msgstr "Inga plattformar tillgängliga"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:492
+msgid "Select a Minecraft version first"
+msgstr "Välj en Minecraft-version först"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:539
+#: src/hosty/gtk_ui/views/properties_view.py:728
+msgid "No builds available"
+msgstr "Inga byggen tillgängliga"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:650
+#: src/hosty/gtk_ui/views/properties_view.py:627
+#, python-brace-format
+msgid "Java {} ✓ Available"
+msgstr "Java {} ✓ Tillgänglig"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:653
+#: src/hosty/gtk_ui/views/properties_view.py:632
+#, python-brace-format
+msgid "Java {} needed - system Java {} can be used"
+msgstr "Java {} krävs – systemets Java {} kan användas"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:656
+#: src/hosty/gtk_ui/views/properties_view.py:635
+#, python-brace-format
+msgid "Java {} needed - will be downloaded automatically"
+msgstr "Java {} krävs – hämtas automatiskt"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:669
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:127
+msgid "Select Server Icon"
+msgstr "Välj serverikon"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:672
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:131
+msgid "Images"
+msgstr "Bilder"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:733
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:201
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:308
+msgid "Import World Folder"
+msgstr "Importera världsmapp"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:791
+#: src/hosty/gtk_ui/views/properties_view.py:879
+#: src/hosty/gtk_ui/views/properties_view.py:1001
+msgid "Back"
+msgstr "Tillbaka"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:793
+#: src/hosty/gtk_ui/dialogs/create_server.py:800
+msgid "Create"
+msgstr "Skapa"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:912
+msgid "Downloading Java Runtime..."
+msgstr "Hämtar Javas körmiljö..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:912
+#, python-brace-format
+msgid "JRE {} for MC {}"
+msgstr "JRE {} för MC {}"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:918
+#, python-brace-format
+msgid "JRE {}"
+msgstr "JRE {}"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:923
+#, python-brace-format
+msgid "Failed to download JRE: {}"
+msgstr "Kunde inte hämta JRE: {}"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:926
+#: src/hosty/shared/backend/download_manager.py:651
+#, python-brace-format
+msgid "Downloading {} installer..."
+msgstr "Hämtar installeraren för {}..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:938
+#: src/hosty/shared/backend/server_manager.py:490
+#, python-brace-format
+msgid "Failed to download {} installer"
+msgstr "Kunde inte hämta installeraren för {}"
+
+#. Step 3: Create server entry
+#: src/hosty/gtk_ui/dialogs/create_server.py:942
+msgid "Creating server..."
+msgstr "Skapar server..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:956
+msgid "Downloading Minecraft server.jar..."
+msgstr "Hämtar Minecrafts server.jar..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:956
+#: src/hosty/gtk_ui/dialogs/create_server.py:961
+#: src/hosty/gtk_ui/dialogs/create_server.py:970
+#, python-brace-format
+msgid "MC {}"
+msgstr "MC {}"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:966
+#: src/hosty/shared/backend/download_manager.py:805
+#, python-brace-format
+msgid "Failed to download server.jar: {}"
+msgstr "Kunde inte hämta server.jar: {}"
+
+#. Step 4: Install the mod loader
+#: src/hosty/gtk_ui/dialogs/create_server.py:970
+#, python-brace-format
+msgid "Installing {} server..."
+msgstr "Installerar {}-server..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:988
+#, python-brace-format
+msgid "{} installation failed: {}"
+msgstr "Installationen av {} misslyckades: {}"
+
+#. Step 5: Apply server settings
+#: src/hosty/gtk_ui/dialogs/create_server.py:992
+msgid "Applying server settings..."
+msgstr "Tillämpar serverinställningar..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1009
+msgid "Importing world folder..."
+msgstr "Importerar världsmapp..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1015
+#, python-brace-format
+msgid "Failed to import world: {}"
+msgstr "Kunde inte importera världen: {}"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1020
+msgid "Applying server icon..."
+msgstr "Tillämpar serverikon..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1029
+#: src/hosty/gtk_ui/dialogs/create_server.py:1051
+msgid "Installing server-optimising mods..."
+msgstr "Installerar serveroptimerande moddar..."
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1036
+#, python-brace-format
+msgid "Unexpected error: {}"
+msgstr "Oväntat fel: {}"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1051
+#, python-brace-format
+msgid "{} · {}"
+msgstr "{} · {}"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1126
+msgid "Creation Failed"
+msgstr "Skapandet misslyckades"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1129
+msgid "Please try again"
+msgstr "Försök igen"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1139
+msgid "Server Created!"
+msgstr "Servern skapades!"
+
+#: src/hosty/gtk_ui/dialogs/create_server.py:1141
+#, python-brace-format
+msgid "Your {} server is ready to start"
+msgstr "Din {}-server är redo att startas"
+
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:48
+msgid "Change Server Icon"
+msgstr "Ändra serverikon"
+
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:54
+#: src/hosty/gtk_ui/views/properties_view.py:167
+msgid "Apply"
+msgstr "Tillämpa"
+
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:70
+msgid "Preview (in-game):"
+msgstr "Förhandsvisning i spelet:"
+
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:100
+msgid "Sidebar:"
+msgstr "Sidopanel:"
+
+#. File chooser button
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:110
+msgid "Choose Image…"
+msgstr "Välj bild…"
+
+#. Info
+#: src/hosty/gtk_ui/dialogs/icon_picker.py:115
+msgid "Select a PNG, JPG, or WebP image."
+msgstr "Välj en PNG-, JPG- eller WebP-bild."
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:33
+#, python-brace-format
+msgid "Manage {} Tunnel"
+msgstr "Hantera {}-tunnel"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:54
+msgid "Save"
+msgstr "Spara"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:65
+msgid "Tunnel Details"
+msgstr "Tunnelinformation"
+
+#. Connection Type
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:68
+msgid "Connection type"
+msgstr "Anslutningstyp"
+
+#. Local Port - editable with SpinButton (+/-)
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:72
+msgid "Local port"
+msgstr "Lokal port"
+
+#. Playit port (show remote port for tunnel endpoint)
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:81
+msgid "Playit port"
+msgstr "Playit-port"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:84
+msgid "Copy Playit port"
+msgstr "Kopiera Playit-port"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:87
+msgid "Playit port copied"
+msgstr "Playit-porten kopierades"
+
+#. Playit Domain
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:93
+msgid "Playit Domain"
+msgstr "Playit-domän"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:96
+msgid "Copy Playit domain"
+msgstr "Kopiera Playit-domän"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:99
+msgid "Playit domain copied"
+msgstr "Playit-domänen kopierades"
+
+#. Regenerate button
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:116
+msgid "Regenerate Domain"
+msgstr "Generera ny domän"
+
+#. Delete button
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:121
+msgid "Delete Tunnel"
+msgstr "Ta bort tunnel"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:186
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:191
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:88
+msgid "Could not access clipboard"
+msgstr "Kunde inte komma åt urklipp"
+
+#: src/hosty/gtk_ui/dialogs/manage_playit_tunnel.py:189
+msgid "Copied to clipboard"
+msgstr "Kopierat till urklipp"
+
+#: src/hosty/gtk_ui/dialogs/managed_mods.py:106
+msgid "No tracked mod files for this modpack yet."
+msgstr "Inga spårade moddfiler för det här moddpaketet ännu."
+
+#: src/hosty/gtk_ui/dialogs/managed_mods.py:111
+msgid "Managed mods"
+msgstr "Hanterade moddar"
+
+#: src/hosty/gtk_ui/dialogs/managed_mods.py:112
+#, python-brace-format
+msgid "{count} mod file"
+msgid_plural "{count} mod files"
+msgstr[0] "{count} moddfil"
+msgstr[1] "{count} moddfiler"
+
+#: src/hosty/gtk_ui/dialogs/managed_mods.py:125
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:859
+msgid "Open mod page"
+msgstr "Öppna moddsidan"
+
+#: src/hosty/gtk_ui/dialogs/managed_mods.py:145
+msgid "View managed mods"
+msgstr "Visa hanterade moddar"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:69
+#: src/hosty/gtk_ui/views/connect/main_view.py:99
+msgid "Set Up Playit"
+msgstr "Konfigurera Playit"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:96
+msgid "Playit Installation Steps"
+msgstr "Installationssteg för Playit"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:99
+msgid ""
+"1. Download Playit agent\n"
+"2. Open the Hosty setup URL\n"
+"3. Paste your setup code\n"
+"4. Link account and start tunnel"
+msgstr ""
+"1. Hämta Playit-agenten\n"
+"2. Öppna Hostys konfigurationsadress\n"
+"3. Klistra in konfigurationskoden\n"
+"4. Länka kontot och starta tunneln"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:110
+msgid "Preparing Playit"
+msgstr "Förbereder Playit"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:111
+msgid "Starting setup..."
+msgstr "Startar konfiguration..."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:119
+msgid "Link Playit"
+msgstr "Länka Playit"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:120
+msgid "Open the setup link and paste the setup code"
+msgstr "Öppna konfigurationslänken och klistra in koden"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:123
+msgid "Setup link"
+msgstr "Konfigurationslänk"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:123
+msgid "Waiting for link..."
+msgstr "Väntar på länk..."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:129
+msgid "Setup code"
+msgstr "Konfigurationskod"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:141
+msgid "Playit setup complete"
+msgstr "Playit är konfigurerat"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:142
+msgid "Your account is linked and tunnel startup is ready for this server."
+msgstr "Kontot är länkat och tunneln kan startas för den här servern."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:180
+msgid "Setup failed"
+msgstr "Konfigurationen misslyckades"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:183
+msgid "You can close this dialog and try again."
+msgstr "Du kan stänga dialogrutan och försöka igen."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:186
+msgid "Failed"
+msgstr "Misslyckades"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:193
+msgid "Checking Playit installation..."
+msgstr "Kontrollerar Playit-installationen..."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:198
+#, python-brace-format
+msgid "Could not install Playit: {}"
+msgstr "Kunde inte installera Playit: {}"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:203
+msgid "Playit install completed but binary path was not found."
+msgstr "Playit installerades men sökvägen till den körbara filen hittades inte."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:221
+msgid "Link Code"
+msgstr "Länkkod"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:234
+msgid "Paste the setup code from the browser first."
+msgstr "Klistra först in konfigurationskoden från webbläsaren."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:240
+msgid "Linking..."
+msgstr "Länkar..."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:244
+msgid "Linking account..."
+msgstr "Länkar konto..."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:245
+msgid "Exchanging setup code with playit."
+msgstr "Växlar konfigurationskoden med Playit."
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:254
+#, python-brace-format
+msgid "Could not link playit account: {}"
+msgstr "Kunde inte länka Playit-kontot: {}"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:280
+#, python-brace-format
+msgid "Account linked, but could not start Playit: {}"
+msgstr "Kontot länkades men Playit kunde inte startas: {}"
+
+#: src/hosty/gtk_ui/dialogs/playit_setup.py:289
+msgid "Done"
+msgstr "Klart"
+
+#. ===== General Group =====
+#: src/hosty/gtk_ui/dialogs/preferences.py:66
+#: src/hosty/gtk_ui/dialogs/shortcuts.py:28
+#: src/hosty/gtk_ui/views/properties_view.py:88
+msgid "General"
+msgstr "Allmänt"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:70
+msgid "Application"
+msgstr "Program"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:72
+msgid "Data folder"
+msgstr "Datamapp"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:85
+msgid "Run in background"
+msgstr "Kör i bakgrunden"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:90
+msgid "Open Hosty on startup"
+msgstr "Öppna Hosty vid systemstart"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:135
+msgid "Prevent sleep while server is running"
+msgstr "Förhindra strömsparläge när servern körs"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:156
+msgid "Appearance"
+msgstr "Utseende"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:164
+msgid "Language"
+msgstr "Språk"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:177
+msgid "Restart required to apply language change"
+msgstr "Omstart krävs för att tillämpa språkändringen"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:186
+#: src/hosty/gtk_ui/views/files/main_view.py:112
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:52
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:101
+msgid "Backups"
+msgstr "Säkerhetskopior"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:190
+msgid "Worlds only"
+msgstr "Endast världar"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:190
+msgid "Everything"
+msgstr "Allt"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:193
+msgid "Auto backup on stop"
+msgstr "Säkerhetskopiera automatiskt vid stopp"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:200
+msgid "Off"
+msgstr "Av"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:207
+msgid "Back up"
+msgstr "Säkerhetskopiera"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:233
+msgid "Never"
+msgstr "Aldrig"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:233
+#, python-brace-format
+msgid "{} days"
+msgstr "{} dagar"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:235
+msgid "Delete backups older than"
+msgstr "Ta bort säkerhetskopior äldre än"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:252
+msgid "Maximum backups per server"
+msgstr "Maximalt antal säkerhetskopior per server"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:253
+msgid "Oldest are deleted first (0 keeps all)"
+msgstr "De äldsta tas bort först (0 behåller alla)"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:273
+#: src/hosty/gtk_ui/views/files/main_view.py:127
+#: src/hosty/gtk_ui/views/files/main_view.py:231
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:165
+msgid "Mods"
+msgstr "Moddar"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:277
+msgid "Auto resolve mod dependencies"
+msgstr "Lös moddberoenden automatiskt"
+
+#. ---------- Remote management ----------
+#: src/hosty/gtk_ui/dialogs/preferences.py:290
+msgid "Remote"
+msgstr "Fjärråtkomst"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:292
+#: src/hosty/gtk_ui/dialogs/preferences.py:299
+msgid "Remote management"
+msgstr "Fjärrhantering"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:294
+msgid ""
+"Serve a management web UI over HTTP so servers can be controlled from "
+"another device (LAN, Tailscale, or behind a reverse proxy)."
+msgstr ""
+"Tillhandahåll ett webbgränssnitt för hantering över HTTP så att servrar kan "
+"styras från en annan enhet (lokalt nätverk, Tailscale eller via en omvänd "
+"proxy)."
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:301
+#: src/hosty/gtk_ui/dialogs/preferences.py:421
+msgid "Disabled"
+msgstr "Inaktiverad"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:310
+msgid "Host"
+msgstr "Värd"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:314
+msgid "Port"
+msgstr "Port"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:318
+msgid "Access token"
+msgstr "Åtkomsttoken"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:324
+msgid "Copy token"
+msgstr "Kopiera token"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:329
+msgid "Regenerate token"
+msgstr "Generera ny token"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:336
+#: src/hosty/gtk_ui/views/connect/main_view.py:328
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1650
+#: src/hosty/gtk_ui/views/files/main_view.py:754
+#: src/hosty/gtk_ui/views/server_detail.py:430
+#: src/hosty/gtk_ui/views/server_detail.py:487
+#: src/hosty/gtk_ui/views/server_detail.py:494
+#: src/hosty/gtk_ui/views/server_detail.py:503
+msgid "OK"
+msgstr "OK"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:344
+msgid "Token copied to clipboard"
+msgstr "Token kopierades till urklipp"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:348
+msgid "Regenerate access token?"
+msgstr "Generera en ny åtkomsttoken?"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:349
+msgid ""
+"A new random token will be generated. The current token will no longer work."
+msgstr "En ny slumpmässig token genereras. Den nuvarande fungerar inte längre."
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:352
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:780
+msgid "Regenerate"
+msgstr "Generera på nytt"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:365
+#: src/hosty/gtk_ui/dialogs/preferences.py:413
+#: src/hosty/gtk_ui/dialogs/preferences.py:431
+msgid "Remote Management Error"
+msgstr "Fel i fjärrhanteringen"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:369
+msgid "New token generated"
+msgstr "Ny token genererad"
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:377
+msgid "Host cannot be empty."
+msgstr "Värden får inte vara tom."
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:381
+#: src/hosty/gtk_ui/dialogs/preferences.py:383
+msgid "Port must be a number between 1024 and 65535."
+msgstr "Porten måste vara ett tal mellan 1024 och 65535."
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:385
+msgid "An access token is required."
+msgstr "En åtkomsttoken krävs."
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:401
+msgid "Could not start the management server."
+msgstr "Kunde inte starta hanteringsservern."
+
+#: src/hosty/gtk_ui/dialogs/preferences.py:406
+#, python-brace-format
+msgid "Running at http://{}:{}"
+msgstr "Körs på http://{}:{}"
+
+#: src/hosty/gtk_ui/dialogs/shortcuts.py:29
+msgid "Create New Server"
+msgstr "Skapa ny server"
+
+#: src/hosty/gtk_ui/dialogs/shortcuts.py:30
+msgid "Open Preferences"
+msgstr "Öppna inställningar"
+
+#: src/hosty/gtk_ui/dialogs/shortcuts.py:31
+msgid "Open Menu"
+msgstr "Öppna meny"
+
+#: src/hosty/gtk_ui/dialogs/shortcuts.py:32
+msgid "Show Keyboard Shortcuts"
+msgstr "Visa kortkommandon"
+
+#: src/hosty/gtk_ui/dialogs/shortcuts.py:33
+msgid "Quit App"
+msgstr "Avsluta programmet"
+
+#: src/hosty/gtk_ui/dialogs/shortcuts.py:34
+msgid "Close Window"
+msgstr "Stäng fönstret"
+
+#: src/hosty/gtk_ui/views/console_view.py:59
+msgid "Type a command..."
+msgstr "Skriv ett kommando..."
+
+#: src/hosty/gtk_ui/views/console_view.py:67
+msgid "Send command"
+msgstr "Skicka kommando"
+
+#: src/hosty/gtk_ui/views/console_view.py:152
+msgid "[Hosty] No server process connected\n"
+msgstr "[Hosty] Ingen serverprocess ansluten\n"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:46
+#: src/hosty/gtk_ui/views/connect/main_view.py:133
+#: src/hosty/gtk_ui/views/connect/main_view.py:156
+#: src/hosty/gtk_ui/views/connect/main_view.py:179
+#: src/hosty/gtk_ui/views/connect/main_view.py:205
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:65
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:75
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:399
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:403
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:407
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:437
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:476
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:500
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:575
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:640
+msgid "Not available"
+msgstr "Inte tillgängligt"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:57
+msgid "Bedrock tunnel updated to support NetherNet"
+msgstr "Bedrock-tunneln uppdaterades för att stödja NetherNet"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:58
+msgid "Learn more"
+msgstr "Läs mer"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:64
+#: src/hosty/gtk_ui/views/properties_view.py:74
+msgid "Restart the server to apply changes"
+msgstr "Starta om servern för att tillämpa ändringarna"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:65
+#: src/hosty/gtk_ui/views/properties_view.py:75
+msgid "Dismiss"
+msgstr "Avfärda"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:91
+#: src/hosty/gtk_ui/views/connect/main_view.py:116
+msgid "Playit.gg"
+msgstr "Playit.gg"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:92
+msgid "Set up Playit to expose your server publicly"
+msgstr "Konfigurera Playit för att göra servern allmänt tillgänglig"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:95
+msgid "Playit setup required"
+msgstr "Playit måste konfigureras"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:96
+msgid "Install and claim Playit for this server"
+msgstr "Installera och registrera Playit för den här servern"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:124
+msgid "Agent"
+msgstr "Agent"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:124
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:398
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:453
+msgid "Stopped"
+msgstr "Stoppad"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:126
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:438
+msgid "Start Agent"
+msgstr "Starta agenten"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:133
+msgid "Java tunnel"
+msgstr "Java-tunnel"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:139
+msgid "Copy Java tunnel domain"
+msgstr "Kopiera Java-tunnelns domän"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:146
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:414
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:519
+msgid "Add Java tunnel"
+msgstr "Lägg till Java-tunnel"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:156
+msgid "Bedrock tunnel"
+msgstr "Bedrock-tunnel"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:162
+msgid "Copy bedrock tunnel domain"
+msgstr "Kopiera Bedrock-tunnelns domän"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:169
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:420
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:548
+msgid "Add Bedrock tunnel"
+msgstr "Lägg till Bedrock-tunnel"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:179
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:378
+msgid "Voice Chat tunnel"
+msgstr "Tunnel för röstchatt"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:184
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:426
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:592
+msgid "Add Voice Chat tunnel"
+msgstr "Lägg till tunnel för röstchatt"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:195
+msgid "Playit settings"
+msgstr "Playit-inställningar"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:199
+msgid "Start with server"
+msgstr "Starta med servern"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:200
+msgid "Automatically start and stop with this server"
+msgstr "Starta och stoppa automatiskt med den här servern"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:205
+msgid "Tunnels"
+msgstr "Tunnlar"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:211
+msgid "Open playit dashboard"
+msgstr "Öppna Playit-panelen"
+
+#: src/hosty/gtk_ui/views/connect/main_view.py:217
+msgid "Set Up Playit Again"
+msgstr "Konfigurera Playit igen"
+
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:25
+msgid "Local Network"
+msgstr "Lokalt nätverk"
+
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:26
+msgid "Share your LAN address for local multiplayer"
+msgstr "Dela din LAN-adress för lokalt flerspelarläge"
+
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:28
+msgid "Local device IP"
+msgstr "Lokal IP-adress"
+
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:34
+msgid "Copy local IP"
+msgstr "Kopiera lokal IP-adress"
+
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:77
+msgid "Local IP not available"
+msgstr "Lokal IP-adress saknas"
+
+#: src/hosty/gtk_ui/views/connect/mixins/local_ip_mixin.py:84
+msgid "Local IP copied"
+msgstr "Lokal IP-adress kopierades"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:33
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:67
+msgid "Whitelist"
+msgstr "Tillåtelselista"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:36
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:240
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:50
+msgid "Add to whitelist"
+msgstr "Lägg till i tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:40
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:70
+msgid "Banned Players"
+msgstr "Avstängda spelare"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:43
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:268
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:58
+msgid "Ban player"
+msgstr "Stäng av spelare"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:48
+msgid "Enable whitelist"
+msgstr "Aktivera tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:49
+msgid "Only whitelisted players can join"
+msgstr "Endast spelare på tillåtelselistan kan gå med"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:56
+msgid "Show all whitelisted"
+msgstr "Visa alla på tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:59
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:71
+msgid "No players"
+msgstr "Inga spelare"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:68
+msgid "Show all banned"
+msgstr "Visa alla avstängda"
+
+#. Translators: number of whitelisted players, e.g. "1 player", "3 players"
+#. Translators: number of banned players, e.g. "1 player", "3 players"
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:88
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:93
+#, python-brace-format
+msgid "{count} player"
+msgid_plural "{count} players"
+msgstr[0] "{count} spelare"
+msgstr[1] "{count} spelare"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:160
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:162
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:309
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1519
+#: src/hosty/gtk_ui/views/files/main_view.py:568
+#: src/hosty/gtk_ui/views/files/main_view.py:695
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:116
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:170
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:222
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:304
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:405
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:938
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1137
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1742
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:129
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:130
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:217
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:241
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:304
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:345
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1120
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1889
+msgid "No server selected"
+msgstr "Ingen server vald"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:170
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:137
+msgid "No whitelisted players"
+msgstr "Inga spelare på tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:174
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:142
+msgid "Unknown UUID"
+msgstr "Okänt UUID"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:182
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:146
+msgid "Remove from whitelist"
+msgstr "Ta bort från tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:191
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:155
+msgid "No banned players"
+msgstr "Inga avstängda spelare"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:195
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:159
+msgid "Banned"
+msgstr "Avstängd"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:200
+msgid "Pardon"
+msgstr "Häv avstängning"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:202
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:165
+msgid "Pardon player"
+msgstr "Häv spelarens avstängning"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:248
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:277
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:46
+msgid "Player name"
+msgstr "Spelarnamn"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:270
+msgid "Ban"
+msgstr "Stäng av"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:280
+msgid "Reason"
+msgstr "Orsak"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:281
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:299
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:303
+msgid "Banned by Hosty"
+msgstr "Avstängd av Hosty"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:309
+#: src/hosty/gtk_ui/views/files/main_view.py:695
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:217
+msgid "Select a server first."
+msgstr "Välj en server först."
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:327
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:233
+#, python-brace-format
+msgid "{} is already listed"
+msgstr "{} finns redan i listan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:334
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:240
+#, python-brace-format
+msgid "Added {} to whitelist"
+msgstr "Lade till {} i tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:348
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:254
+#, python-brace-format
+msgid "Banned {}"
+msgstr "Stängde av {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:353
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:261
+msgid "Could not save"
+msgstr "Kunde inte spara"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:353
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:261
+msgid "Failed to write player list file."
+msgstr "Kunde inte skriva spelarlistans fil."
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:392
+#, python-brace-format
+msgid "Restored {} to whitelist"
+msgstr "Återställde {} i tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:395
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:282
+#, python-brace-format
+msgid "Removed {} from whitelist"
+msgstr "Tog bort {} från tillåtelselistan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:434
+#, python-brace-format
+msgid "Restored ban for {}"
+msgstr "Återställde avstängningen för {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/players_mixin.py:437
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:299
+#, python-brace-format
+msgid "Unbanned {}"
+msgstr "Hävde avstängningen för {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:133
+msgid "Bedrock now uses NetherNet"
+msgstr "Bedrock använder nu NetherNet"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:136
+msgid ""
+"Minecraft Bedrock replaced RakNet with NetherNet in October 2026. Hosty "
+"moved this server's Bedrock tunnel to the new NetherNet type and updated "
+"Geyser automatically.\n"
+"\n"
+"Bedrock players join the Bedrock tunnel address on port 19132. Java players "
+"are not affected."
+msgstr ""
+"Minecraft Bedrock ersatte RakNet med NetherNet i oktober 2026. Hosty "
+"flyttade serverns Bedrock-tunnel till den nya NetherNet-typen och "
+"uppdaterade Geyser automatiskt.\n"
+"\n"
+"Bedrock-spelare ansluter till Bedrock-tunnelns adress på port 19132. Java-"
+"spelare påverkas inte."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:143
+msgid "Got it"
+msgstr "Jag förstår"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:147
+msgid "Open Playit's Geyser guide"
+msgstr "Öppna Playits Geyser-guide"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:372
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:806
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1076
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1262
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1311
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1368
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1673
+msgid "A tunnel operation is already in progress"
+msgstr "En tunnelåtgärd pågår redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:376
+msgid "Bedrock (NetherNet) tunnel"
+msgstr "Bedrock-tunnel (NetherNet)"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:447
+msgid "Running"
+msgstr "Körs"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:448
+#: src/hosty/gtk_ui/views/server_detail.py:329
+msgid "Stop"
+msgstr "Stoppa"
+
+#. Start/Stop button -- use standard Adwaita suggested-action / destructive-action
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:454
+#: src/hosty/gtk_ui/views/server_detail.py:79
+#: src/hosty/gtk_ui/views/server_detail.py:335
+msgid "Start"
+msgstr "Starta"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:472
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:496
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:573
+msgid "Tunnel missing"
+msgstr "Tunneln saknas"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:507
+msgid "Manage Java tunnel"
+msgstr "Hantera Java-tunnel"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:513
+msgid "Repair Java tunnel"
+msgstr "Reparera Java-tunnel"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:536
+msgid "Manage Bedrock tunnel"
+msgstr "Hantera Bedrock-tunnel"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:542
+msgid "Repair Bedrock tunnel"
+msgstr "Reparera Bedrock-tunnel"
+
+#. Voice chat is fully automatic via the mod: show status, never
+#. the domain/port (nothing to copy).
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:571
+msgid "Configured"
+msgstr "Konfigurerad"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:580
+msgid "Manage Voice Chat tunnel"
+msgstr "Hantera tunnel för röstchatt"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:586
+msgid "Repair Voice Chat tunnel"
+msgstr "Reparera tunnel för röstchatt"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:625
+msgid "Starting..."
+msgstr "Startar..."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:643
+#, python-brace-format
+msgid "{} of {} used"
+msgstr "{} av {} används"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:697
+msgid "Java tunnel domain copied"
+msgstr "Java-tunnelns domän kopierades"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:715
+msgid "Bedrock tunnel domain copied"
+msgstr "Bedrock-tunnelns domän kopierades"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:745
+msgid "Playit setup completed"
+msgstr "Playit-konfigurationen slutfördes"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:749
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1757
+msgid "Could not open browser"
+msgstr "Kunde inte öppna webbläsaren"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:749
+msgid "Unable to open playit dashboard."
+msgstr "Kunde inte öppna Playit-panelen."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:753
+#, python-brace-format
+msgid "Delete {} tunnel?"
+msgstr "Ta bort {}-tunneln?"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:755
+msgid ""
+"This will remove the current tunnel domain for this server. You can add a "
+"new tunnel again later."
+msgstr ""
+"Detta tar bort den nuvarande tunneldomänen för servern. Du kan lägga till en "
+"ny tunnel senare."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:772
+#, python-brace-format
+msgid "Regenerate {} tunnel?"
+msgstr "Generera en ny {}-tunnel?"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:775
+msgid ""
+"This will replace the current tunnel domain with a new one. Players using "
+"the old domain will no longer be able to connect."
+msgstr ""
+"Detta ersätter den nuvarande tunneldomänen med en ny. Spelare som använder "
+"den gamla domänen kan inte längre ansluta."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:803
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:920
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1073
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1677
+msgid "Playit startup is already in progress"
+msgstr "Playit-starten pågår redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:845
+msgid "Could not update Java tunnel"
+msgstr "Kunde inte uppdatera Java-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:859
+#, python-brace-format
+msgid "Java port changed to {}"
+msgstr "Java-porten ändrades till {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:891
+msgid "Could not create Java tunnel"
+msgstr "Kunde inte skapa Java-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:892
+#, python-brace-format
+msgid "{} Java port restored to {}."
+msgstr "{} Java-porten återställdes till {}."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:901
+msgid "Minecraft Java (TCP)"
+msgstr "Minecraft Java (TCP)"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:923
+msgid "Java tunnel operation is already in progress"
+msgstr "En Java-tunnelåtgärd pågår redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:926
+msgid "Bedrock tunnel creation is already in progress"
+msgstr "En Bedrock-tunnel skapas redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:969
+msgid "Could not update Bedrock tunnel"
+msgstr "Kunde inte uppdatera Bedrock-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:991
+#, python-brace-format
+msgid "Bedrock port changed to {}"
+msgstr "Bedrock-porten ändrades till {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1034
+msgid "Could not create Bedrock tunnel"
+msgstr "Kunde inte skapa Bedrock-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1035
+#, python-brace-format
+msgid "{} Bedrock port restored to {}."
+msgstr "{} Bedrock-porten återställdes till {}."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1044
+msgid "Minecraft Bedrock (UDP)"
+msgstr "Minecraft Bedrock (UDP)"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1079
+msgid "Voice Chat tunnel creation is already in progress"
+msgstr "En tunnel för röstchatt skapas redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1140
+#, python-brace-format
+msgid "{}. Restart the server to apply voice chat settings."
+msgstr "{}. Starta om servern för att tillämpa röstchattsinställningarna."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1144
+msgid "Could not update Voice Chat tunnel"
+msgstr "Kunde inte uppdatera röstchatts-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1167
+#, python-brace-format
+msgid "Voice Chat port changed to {}"
+msgstr "Röstchattens port ändrades till {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1221
+msgid "Could not create Voice Chat tunnel"
+msgstr "Kunde inte skapa röstchatts-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1222
+#, python-brace-format
+msgid "{} Voice Chat port restored to {}."
+msgstr "{} Röstchattens port återställdes till {}."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1231
+msgid "Simple Voice Chat (UDP)"
+msgstr "Simple Voice Chat (UDP)"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1289
+msgid "Java tunnel already missing"
+msgstr "Java-tunneln saknas redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1291
+msgid "Could not delete Java tunnel"
+msgstr "Kunde inte ta bort Java-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1346
+msgid "Bedrock tunnel already missing"
+msgstr "Bedrock-tunneln saknas redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1348
+msgid "Could not delete Bedrock tunnel"
+msgstr "Kunde inte ta bort Bedrock-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1395
+msgid "Voice Chat tunnel already missing"
+msgstr "Tunneln för röstchatt saknas redan"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1397
+msgid "Could not delete Voice Chat tunnel"
+msgstr "Kunde inte ta bort röstchatts-tunneln"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1541
+#, python-brace-format
+msgid "{} is not available for Minecraft {}"
+msgstr "{} är inte tillgängligt för Minecraft {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1588
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1645
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1477
+#, python-brace-format
+msgid "Installed {}"
+msgstr "Installerade {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1592
+#, python-brace-format
+msgid "Add {} tunnel?"
+msgstr "Lägga till {}-tunnel?"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1600
+#, python-brace-format
+msgid ""
+"This tunnel needs {}. Hosty can install compatible {} versions automatically."
+msgstr ""
+"Tunneln kräver {}. Hosty kan automatiskt installera kompatibla {}-versioner."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1606
+msgid "Install Mods"
+msgstr "Installera moddar"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1621
+#, python-brace-format
+msgid "Installing {} mod support..."
+msgstr "Installerar stöd för {}-moddar..."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1632
+#, python-brace-format
+msgid "Could not install {}: {}"
+msgstr "Kunde inte installera {}: {}"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1648
+msgid "Some mods were not installed"
+msgstr "Vissa moddar installerades inte"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1649
+#, python-brace-format
+msgid ""
+"{}\n"
+"\n"
+"Hosty will create the tunnel anyway."
+msgstr ""
+"{}\n"
+"\n"
+"Hosty skapar tunneln ändå."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1756
+msgid "Playit start failed unexpectedly; please try again."
+msgstr "Playit kunde oväntat inte startas. Försök igen."
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1764
+msgid "Playit agent started"
+msgstr "Playit-agenten startades"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1766
+msgid "Could not start playit"
+msgstr "Kunde inte starta Playit"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1787
+msgid "Playit agent stopped"
+msgstr "Playit-agenten stoppades"
+
+#: src/hosty/gtk_ui/views/connect/mixins/playit_mixin.py:1789
+msgid "Could not stop playit"
+msgstr "Kunde inte stoppa Playit"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:91
+#: src/hosty/gtk_ui/views/server_detail.py:97
+msgid "Files"
+msgstr "Filer"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:104
+msgid "Worlds"
+msgstr "Världar"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:105
+msgid "Open server folder"
+msgstr "Öppna servermappen"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:114
+msgid "0 backups"
+msgstr "0 säkerhetskopior"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:128
+#: src/hosty/gtk_ui/views/files/main_view.py:232
+msgid "Open mods folder"
+msgstr "Öppna moddmappen"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:134
+#: src/hosty/gtk_ui/views/files/main_view.py:232
+msgid "Open plugins folder"
+msgstr "Öppna mappen för insticksprogram"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:142
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:187
+msgid "Modrinth"
+msgstr "Modrinth"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:150
+#: src/hosty/gtk_ui/views/files/main_view.py:235
+msgid "Mod updates"
+msgstr "Modduppdateringar"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:156
+msgid "Check for updates"
+msgstr "Sök efter uppdateringar"
+
+#. "Installed Mods" collapsible section (modpacks + standalone mods)
+#: src/hosty/gtk_ui/views/files/main_view.py:163
+#: src/hosty/gtk_ui/views/files/main_view.py:233
+msgid "Installed Mods"
+msgstr "Installerade moddar"
+
+#. "Installed Plugins" collapsible section (Arclight hybrid servers)
+#: src/hosty/gtk_ui/views/files/main_view.py:174
+#: src/hosty/gtk_ui/views/files/main_view.py:233
+msgid "Installed Plugins"
+msgstr "Installerade insticksprogram"
+
+#. "Installed Datapacks" collapsible section
+#: src/hosty/gtk_ui/views/files/main_view.py:186
+msgid "Installed Datapacks"
+msgstr "Installerade datapaket"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:196
+msgid "Disabled by Version Updates"
+msgstr "Inaktiverade av versionsuppdateringar"
+
+#. ===== Players Group =====
+#: src/hosty/gtk_ui/views/files/main_view.py:208
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:32
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:78
+#: src/hosty/gtk_ui/views/properties_view.py:200
+msgid "Players"
+msgstr "Spelare"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:227
+msgid "Mods & Plugins"
+msgstr "Moddar och insticksprogram"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:229
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:167
+msgid "Plugins"
+msgstr "Insticksprogram"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:234
+#: src/hosty/gtk_ui/views/files/main_view.py:251
+#: src/hosty/gtk_ui/views/files/main_view.py:419
+#: src/hosty/gtk_ui/views/files/main_view.py:438
+msgid "No plugins installed"
+msgstr "Inga insticksprogram installerade"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:234
+#: src/hosty/gtk_ui/views/files/main_view.py:251
+#: src/hosty/gtk_ui/views/files/main_view.py:419
+msgid "No mods installed"
+msgstr "Inga moddar installerade"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:235
+msgid "Plugin updates"
+msgstr "Uppdateringar av insticksprogram"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:358
+#: src/hosty/gtk_ui/views/files/main_view.py:360
+#: src/hosty/gtk_ui/views/files/main_view.py:363
+#: src/hosty/gtk_ui/views/files/main_view.py:366
+#: src/hosty/gtk_ui/views/files/main_view.py:369
+msgid "No server folder"
+msgstr "Ingen servermapp"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:378
+msgid "No worlds yet"
+msgstr "Inga världar ännu"
+
+#. Translators: number of installed items, e.g. "1 item", "3 items"
+#: src/hosty/gtk_ui/views/files/main_view.py:426
+#: src/hosty/gtk_ui/views/files/main_view.py:443
+#: src/hosty/gtk_ui/views/files/main_view.py:497
+#: src/hosty/gtk_ui/views/files/main_view.py:551
+#: src/hosty/gtk_ui/views/properties_view.py:811
+#, python-brace-format
+msgid "{count} item"
+msgid_plural "{count} items"
+msgstr[0] "{count} objekt"
+msgstr[1] "{count} objekt"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:428
+#: src/hosty/gtk_ui/views/files/main_view.py:445
+#: src/hosty/gtk_ui/views/files/main_view.py:499
+msgid "None installed"
+msgstr "Inga installerade"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:472
+msgid "Delete datapack file"
+msgstr "Ta bort datapaketfil"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:475
+#, python-brace-format
+msgid "datapack \"{}\""
+msgstr "datapaket \"{}\""
+
+#: src/hosty/gtk_ui/views/files/main_view.py:485
+msgid "No datapacks installed"
+msgstr "Inga datapaket installerade"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:513
+#: src/hosty/gtk_ui/views/properties_view.py:96
+#: src/hosty/gtk_ui/views/properties_view.py:471
+#: src/hosty/gtk_ui/views/properties_view.py:817
+#: src/hosty/gtk_ui/views/sidebar.py:55
+msgid "Unknown"
+msgstr "Okänd"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:530
+msgid "Open Modrinth page"
+msgstr "Öppna Modrinth-sidan"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:536
+msgid "Delete disabled file"
+msgstr "Ta bort inaktiverad fil"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:545
+msgid "No disabled items"
+msgstr "Inga inaktiverade objekt"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:551
+msgid "None disabled"
+msgstr "Inga inaktiverade"
+
+#. Translators: number of backups, e.g. "1 backup", "3 backups"
+#: src/hosty/gtk_ui/views/files/main_view.py:573
+#, python-brace-format
+msgid "{count} backup"
+msgid_plural "{count} backups"
+msgstr[0] "{count} säkerhetskopia"
+msgstr[1] "{count} säkerhetskopior"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:625
+msgid "Could not delete disabled item"
+msgstr "Kunde inte ta bort det inaktiverade objektet"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:675
+msgid "Could not open path"
+msgstr "Kunde inte öppna sökvägen"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:704
+msgid "Could not delete"
+msgstr "Kunde inte ta bort"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:723
+#, python-brace-format
+msgid "Restored {}"
+msgstr "Återställde {}"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:725
+msgid "Could not undo"
+msgstr "Kunde inte ångra"
+
+#: src/hosty/gtk_ui/views/files/main_view.py:747
+#, python-brace-format
+msgid "Deleted {}"
+msgstr "Tog bort {}"
+
+#. Actions
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:62
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:183
+msgid "Actions"
+msgstr "Åtgärder"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:63
+msgid "Open backups folder"
+msgstr "Öppna mappen med säkerhetskopior"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:70
+msgid "Create world backup"
+msgstr "Säkerhetskopiera världen"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:79
+msgid "Create full backup"
+msgstr "Skapa fullständig säkerhetskopia"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:80
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:244
+msgid "Back up the entire server folder, including mods and executables"
+msgstr "Säkerhetskopiera hela servermappen, inklusive moddar och körbara filer"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:94
+msgid "Available Backups"
+msgstr "Tillgängliga säkerhetskopior"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:121
+msgid "No backups yet"
+msgstr "Inga säkerhetskopior ännu"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:138
+#, python-brace-format
+msgid " Version {} ·"
+msgstr " Version {} ·"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:145
+msgid "Restore backup"
+msgstr "Återställ säkerhetskopia"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:150
+msgid "Delete backup"
+msgstr "Ta bort säkerhetskopia"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:161
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:216
+msgid "Backup in progress"
+msgstr "Säkerhetskopiering pågår"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:161
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:216
+msgid "Please wait for the current backup task to finish."
+msgstr "Vänta tills den pågående säkerhetskopieringen är klar."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:164
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:219
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:259
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:252
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:912
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1009
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1972
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2219
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:238
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:301
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:371
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1107
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1876
+#: src/hosty/shared/backend/server_manager.py:2465
+#: src/hosty/shared/backend/server_manager.py:2505
+#: src/hosty/shared/backend/server_manager.py:2606
+#: src/hosty/shared/backend/server_manager.py:2651
+#: src/hosty/shared/backend/server_manager.py:2756
+msgid "Server is running"
+msgstr "Servern körs"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:164
+msgid "Stop the server before creating a backup."
+msgstr "Stoppa servern innan du skapar en säkerhetskopia."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:170
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:222
+msgid "Select a server to manage backups."
+msgstr "Välj en server för att hantera säkerhetskopior."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:177
+msgid "Creating backup..."
+msgstr "Skapar säkerhetskopia..."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:196
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:207
+msgid "Back up world folders only"
+msgstr "Säkerhetskopiera endast världsmappar"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:198
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:248
+#, python-brace-format
+msgid "Saved {}"
+msgstr "Sparade {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:208
+msgid "Backup failed"
+msgstr "Säkerhetskopieringen misslyckades"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:219
+msgid "Stop the server before creating a full backup."
+msgstr "Stoppa servern innan du skapar en fullständig säkerhetskopia."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:230
+msgid "Creating full backup..."
+msgstr "Skapar fullständig säkerhetskopia..."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:250
+msgid "Full backup failed"
+msgstr "Fullständig säkerhetskopiering misslyckades"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:259
+msgid "Stop the server before restoring a backup."
+msgstr "Stoppa servern innan du återställer en säkerhetskopia."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:263
+msgid "Restore backup?"
+msgstr "Återställa säkerhetskopian?"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:266
+#, python-brace-format
+msgid ""
+"Restore “{}”?\n"
+"\n"
+msgstr ""
+"Återställa ”{}”?\n"
+"\n"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:269
+msgid ""
+"WARNING: This is a full backup. Restoring it will completely replace ALL "
+"server configuration, mods, and world files."
+msgstr ""
+"VARNING: Detta är en fullständig säkerhetskopia. Återställningen ersätter "
+"HELA serverkonfigurationen, alla moddar och alla världsfiler."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:276
+#, python-brace-format
+msgid ""
+"\n"
+"\n"
+"Downgrade warning: this backup is for Minecraft {backup_version}, but this "
+"server is currently on Minecraft {current_version}."
+msgstr ""
+"\n"
+"\n"
+"Nedgraderingsvarning: Säkerhetskopian gäller Minecraft {backup_version}, men "
+"servern kör för närvarande Minecraft {current_version}."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:280
+msgid "This replaces only world folders contained in the backup."
+msgstr "Detta ersätter endast världsmapparna i säkerhetskopian."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:284
+msgid "Restore"
+msgstr "Återställ"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:298
+msgid "Backup task active"
+msgstr "Säkerhetskopiering pågår"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:298
+msgid "Wait for the active backup task to finish."
+msgstr "Vänta tills den pågående säkerhetskopieringen är klar."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:304
+msgid "Select a server before restoring a backup."
+msgstr "Välj en server innan du återställer en säkerhetskopia."
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:381
+msgid "Backup restored"
+msgstr "Säkerhetskopian återställdes"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:389
+msgid "Restore failed"
+msgstr "Återställningen misslyckades"
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:398
+#, python-brace-format
+msgid "backup \"{}\""
+msgstr "säkerhetskopia \"{}\""
+
+#: src/hosty/gtk_ui/views/files/mixins/backups_mixin.py:405
+msgid "Select a server to open backups."
+msgstr "Välj en server för att öppna säkerhetskopior."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:229
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:231
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:849
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:851
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:882
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:884
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2134
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2136
+#, python-brace-format
+msgid "version {}"
+msgstr "version {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:237
+msgid "Open datapack page"
+msgstr "Öppna datapaketsidan"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:242
+msgid "Delete datapack"
+msgstr "Ta bort datapaket"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:252
+msgid "Stop the server before deleting a datapack."
+msgstr "Stoppa servern innan du tar bort ett datapaket."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:256
+msgid "Delete datapack?"
+msgstr "Ta bort datapaketet?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:257
+#, python-brace-format
+msgid "Remove \"{}\" from this server?"
+msgstr "Ta bort \"{}\" från servern?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:287
+msgid " (file deleted)"
+msgstr " (filen borttagen)"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:288
+#, python-brace-format
+msgid "Deleted {}{}"
+msgstr "Tog bort {}{}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:846
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:143
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1865
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:2131
+msgid "Dependency"
+msgstr "Beroende"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:866
+msgid "Delete mod"
+msgstr "Ta bort modd"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:880
+#, python-brace-format
+msgid "{} managed mods"
+msgstr "{} hanterade moddar"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:896
+msgid "Open modpack page"
+msgstr "Öppna moddpaketets sida"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:901
+msgid "Delete modpack"
+msgstr "Ta bort moddpaket"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:912
+msgid "Stop the server before deleting a modpack."
+msgstr "Stoppa servern innan du tar bort ett moddpaket."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:916
+msgid "Delete modpack?"
+msgstr "Ta bort moddpaketet?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:917
+#, python-brace-format
+msgid "Remove \"{}\" and delete its managed mod files from this server?"
+msgstr "Ta bort \"{}\" och dess hanterade moddfiler från servern?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:938
+msgid "Select a server before deleting a modpack."
+msgstr "Välj en server innan du tar bort ett moddpaket."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:959
+#, python-brace-format
+msgid "Deleted {} ({} mod files removed)"
+msgstr "Tog bort {} ({} moddfiler borttagna)"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:976
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1057
+#: src/hosty/gtk_ui/views/properties_view.py:495
+msgid "Checking for updates..."
+msgstr "Söker efter uppdateringar..."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:989
+#, python-brace-format
+msgid "{count} update available"
+msgid_plural "{count} updates available"
+msgstr[0] "{count} uppdatering tillgänglig"
+msgstr[1] "{count} uppdateringar tillgängliga"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:992
+msgid "Up to date"
+msgstr "Aktuellt"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1000
+msgid "Plugin update check already running"
+msgstr "Sökning efter uppdateringar av insticksprogram pågår redan"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1002
+msgid "Mod update check already running"
+msgstr "Sökning efter modduppdateringar pågår redan"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1010
+msgid "Stop the server before checking for plugin updates."
+msgstr "Stoppa servern innan du söker efter uppdateringar av insticksprogram."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1012
+msgid "Stop the server before checking for mod updates."
+msgstr "Stoppa servern innan du söker efter modduppdateringar."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1017
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1110
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1879
+msgid "Unknown version"
+msgstr "Okänd version"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1017
+msgid "Could not determine Minecraft version for this server."
+msgstr "Kunde inte avgöra serverns Minecraft-version."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1042
+msgid "Updates"
+msgstr "Uppdateringar"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1047
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1578
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1580
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:824
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:984
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1229
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1287
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1353
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1362
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1422
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1484
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1561
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1570
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1615
+msgid "Install"
+msgstr "Installera"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1070
+msgid "Select all"
+msgstr "Markera alla"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1075
+msgid "Unselect all"
+msgstr "Avmarkera alla"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1092
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1144
+msgid "Updating"
+msgstr "Uppdaterar"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1093
+#: src/hosty/gtk_ui/views/properties_view.py:600
+msgid "Preparing update"
+msgstr "Förbereder uppdatering"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1132
+msgid "Select at least one update to install"
+msgstr "Välj minst en uppdatering att installera"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1137
+msgid "Select a server before updating mods."
+msgstr "Välj en server innan du uppdaterar moddar."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1162
+msgid "Nothing was updated"
+msgstr "Inget uppdaterades"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1163
+msgid "No updates could be applied."
+msgstr "Inga uppdateringar kunde tillämpas."
+
+#. Translators: e.g. "1 update applied", "3 updates applied"
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1167
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1179
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1946
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1950
+#, python-brace-format
+msgid "{count} update applied."
+msgid_plural "{count} updates applied."
+msgstr[0] "{count} uppdatering tillämpades."
+msgstr[1] "{count} uppdateringar tillämpades."
+
+#. Translators: e.g. "1 failed", "3 failed"
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1171
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1954
+#, python-brace-format
+msgid "{count} failed."
+msgid_plural "{count} failed."
+msgstr[0] "{count} misslyckades."
+msgstr[1] "{count} misslyckades."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1174
+msgid "Updates finished with errors"
+msgstr "Uppdateringarna slutfördes med fel"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1186
+#, python-brace-format
+msgid ""
+"{count} update was skipped because dependencies are managed by a modpack."
+msgid_plural ""
+"{count} updates were skipped because dependencies are managed by a modpack."
+msgstr[0] ""
+"{count} uppdatering hoppades över eftersom beroendena hanteras av ett "
+"moddpaket."
+msgstr[1] ""
+"{count} uppdateringar hoppades över eftersom beroendena hanteras av ett "
+"moddpaket."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1195
+msgid "All updates installed"
+msgstr "Alla uppdateringar installerade"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1539
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1545
+msgid "You're up to date"
+msgstr "Du har de senaste versionerna"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1540
+#, python-brace-format
+msgid "No safe updates found ({} blocked by modpack-managed dependencies)"
+msgstr ""
+"Inga säkra uppdateringar hittades ({} blockeras av beroenden som hanteras av "
+"moddpaket)"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1546
+msgid "All tracked mods, plugins and datapacks are up to date"
+msgstr "Alla spårade moddar, insticksprogram och datapaket är aktuella"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1554
+#, python-brace-format
+msgid "{} → {}"
+msgstr "{} → {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1582
+#, python-brace-format
+msgid "Install ({})"
+msgstr "Installera ({})"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1640
+#, python-brace-format
+msgid "Modpacks ({})"
+msgstr "Moddpaket ({})"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1654
+#, python-brace-format
+msgid "Mods ({})"
+msgstr "Moddar ({})"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1667
+#, python-brace-format
+msgid "Plugins ({})"
+msgstr "Insticksprogram ({})"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1680
+#, python-brace-format
+msgid "Datapacks ({})"
+msgstr "Datapaket ({})"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1692
+msgid "Notes"
+msgstr "Anteckningar"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1696
+msgid "Skipped updates"
+msgstr "Överhoppade uppdateringar"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1698
+#, python-brace-format
+msgid ""
+"{count} standalone update was skipped because dependencies are managed by a "
+"modpack."
+msgid_plural ""
+"{count} standalone updates were skipped because dependencies are managed by "
+"a modpack."
+msgstr[0] ""
+"{count} fristående uppdatering hoppades över eftersom beroendena hanteras av "
+"ett moddpaket."
+msgstr[1] ""
+"{count} fristående uppdateringar hoppades över eftersom beroendena hanteras "
+"av ett moddpaket."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1740
+msgid "Select a server to update plugins."
+msgstr "Välj en server för att uppdatera insticksprogram."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1740
+msgid "Select a server to update mods."
+msgstr "Välj en server för att uppdatera moddar."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1814
+#, python-brace-format
+msgid "Updating modpack {}/{}: {}"
+msgstr "Uppdaterar moddpaket {}/{}: {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1877
+#, python-brace-format
+msgid "Updating standalone mod {}/{}: {}"
+msgstr "Uppdaterar fristående modd {}/{}: {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1906
+#, python-brace-format
+msgid "Updating datapack {}/{}: {}"
+msgstr "Uppdaterar datapaket {}/{}: {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1933
+#, python-brace-format
+msgid "Updating plugin {}/{}: {}"
+msgstr "Uppdaterar insticksprogram {}/{}: {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1972
+msgid "Stop the server before removing mods."
+msgstr "Stoppa servern innan du tar bort moddar."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1995
+msgid "Delete dependency mod?"
+msgstr "Ta bort beroendemodden?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1997
+#, python-brace-format
+msgid ""
+"The following mods depend on \"{}\":\n"
+"\n"
+"{}{}\n"
+"\n"
+"{}"
+msgstr ""
+"Följande moddar beror på \"{}\":\n"
+"\n"
+"{}{}\n"
+"\n"
+"{}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:1998
+msgid "Are you sure you want to proceed?"
+msgstr "Vill du verkligen fortsätta?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2002
+msgid "Delete mod?"
+msgstr "Ta bort modden?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2003
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2224
+#, python-brace-format
+msgid "Remove “{}”?"
+msgstr "Ta bort ”{}”?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2143
+msgid "Open plugin page"
+msgstr "Öppna sidan för insticksprogrammet"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2150
+msgid "Delete plugin"
+msgstr "Ta bort insticksprogram"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2169
+msgid "File missing"
+msgstr "Filen saknas"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2173
+msgid "Remove plugin record"
+msgstr "Ta bort posten för insticksprogrammet"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2215
+#, python-brace-format
+msgid "Removed {}"
+msgstr "Tog bort {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2219
+msgid "Stop the server before removing plugins."
+msgstr "Stoppa servern innan du tar bort insticksprogram."
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2223
+msgid "Delete plugin?"
+msgstr "Ta bort insticksprogrammet?"
+
+#: src/hosty/gtk_ui/views/files/mixins/mods_mixin.py:2235
+#, python-brace-format
+msgid "plugin \"{}\""
+msgstr "insticksprogram \"{}\""
+
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:43
+msgid "Manage Players"
+msgstr "Hantera spelare"
+
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:44
+msgid "Add names to whitelist or ban list"
+msgstr "Lägg till namn i tillåtelse- eller avstängningslistan"
+
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:211
+msgid "Missing player name"
+msgstr "Spelarnamn saknas"
+
+#: src/hosty/gtk_ui/views/files/mixins/players_mixin.py:211
+msgid "Enter a player name first."
+msgstr "Ange ett spelarnamn först."
+
+#. We need a subpage shell for proper rendering. Assuming it exists in mixin or parent view.
+#. But wait, `_build_subpage_shell` is in BackupsMixin. Let's see if we can use it.
+#. If FilesView inherits both, self._build_subpage_shell is available.
+#. ===== World Group =====
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:49
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:77
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:226
+#: src/hosty/gtk_ui/views/properties_view.py:176
+msgid "World"
+msgstr "Värld"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:64
+msgid "0 dimensions"
+msgstr "0 dimensioner"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:66
+#, python-brace-format
+msgid "{} dimensions"
+msgstr "{} dimensioner"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:102
+msgid "Copy world seed"
+msgstr "Kopiera världens frö"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:111
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:256
+msgid "World Type"
+msgstr "Världstyp"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:127
+msgid "No dimension folders found"
+msgstr "Inga dimensionsmappar hittades"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:141
+#, python-brace-format
+msgid "Delete {}"
+msgstr "Ta bort {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:177
+msgid "World Info"
+msgstr "Världsinformation"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:185
+msgid "Open World Folder"
+msgstr "Öppna världsmappen"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:191
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:349
+msgid "Export World"
+msgstr "Exportera värld"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:196
+msgid "Reset World"
+msgstr "Återställ världen"
+
+#. Dimensions (refreshed in place by delete/reset/import via
+#. _refresh_open_world_page).
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:214
+msgid "Dimensions"
+msgstr "Dimensioner"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:232
+msgid "World seed copied"
+msgstr "Världens frö kopierades"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:238
+msgid "Stop the server before resetting the world."
+msgstr "Stoppa servern innan du återställer världen."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:241
+msgid "Select a server before resetting the world."
+msgstr "Välj en server innan du återställer världen."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:251
+msgid "Seed"
+msgstr "Frö"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:267
+msgid "Reset world"
+msgstr "Återställ världen"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:268
+msgid ""
+"This deletes the current world and creates a new one. Leave Seed empty for a "
+"random seed."
+msgstr ""
+"Detta tar bort den nuvarande världen och skapar en ny. Lämna Frö tomt för "
+"ett slumpmässigt frö."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:271
+msgid "Reset"
+msgstr "Återställ"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:290
+msgid "World reset"
+msgstr "Världen återställdes"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:294
+msgid "Could not reset world"
+msgstr "Kunde inte återställa världen"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:301
+msgid "Stop the server before importing a world."
+msgstr "Stoppa servern innan du importerar en värld."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:304
+msgid "Select a server before importing a world."
+msgstr "Välj en server innan du importerar en värld."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:322
+msgid "Import world folder?"
+msgstr "Importera världsmapp?"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:323
+msgid "Hosty will replace the existing world with a the imported folder."
+msgstr "Hosty ersätter den befintliga världen med den importerade mappen."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:325
+msgid "Import"
+msgstr "Importera"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:334
+#, python-brace-format
+msgid "Imported world {}"
+msgstr "Importerade världen {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:338
+msgid "Could not import world"
+msgstr "Kunde inte importera världen"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:345
+msgid "Select a server before exporting a world."
+msgstr "Välj en server innan du exporterar en värld."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:365
+msgid "World exported"
+msgstr "Världen exporterades"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:367
+msgid "Could not export world"
+msgstr "Kunde inte exportera världen"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:371
+msgid "Stop the server before deleting a dimension."
+msgstr "Stoppa servern innan du tar bort en dimension."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:375
+msgid "Cannot delete world root"
+msgstr "Kan inte ta bort världens rotmapp"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:375
+msgid "Delete only individual dimensions from this list."
+msgstr "Ta endast bort enskilda dimensioner från den här listan."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:379
+msgid "Delete dimension?"
+msgstr "Ta bort dimensionen?"
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:380
+#, python-brace-format
+msgid "Delete dimension “{}”? This cannot be undone."
+msgstr "Ta bort dimensionen ”{}”? Detta kan inte ångras."
+
+#: src/hosty/gtk_ui/views/files/mixins/worlds_mixin.py:397
+#, python-brace-format
+msgid "dimension \"{}\""
+msgstr "dimension \"{}\""
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:54
+msgid "Stop the server before installing plugins."
+msgstr "Stoppa servern innan du installerar insticksprogram."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:55
+msgid "Stop the server before installing mods."
+msgstr "Stoppa servern innan du installerar moddar."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:61
+msgid "Select a server before installing plugins."
+msgstr "Välj en server innan du installerar insticksprogram."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:62
+msgid "Select a server before installing mods."
+msgstr "Välj en server innan du installerar moddar."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:95
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:99
+#: src/hosty/gtk_ui/views/properties_view.py:878
+#: src/hosty/gtk_ui/views/properties_view.py:934
+#: src/hosty/gtk_ui/views/properties_view.py:950
+#: src/hosty/gtk_ui/views/properties_view.py:1002
+msgid "Update"
+msgstr "Uppdatera"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:96
+msgid "Downgrade"
+msgstr "Nedgradera"
+
+#. Plain label (not an image): the selection checkmark updater
+#. only strips trailing images, so the badge survives.
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:133
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:135
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:137
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:144
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:151
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1011
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1013
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1015
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1017
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1216
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1272
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1397
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1418
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1467
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1865
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:2075
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:2131
+msgid "Installed"
+msgstr "Installerat"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:169
+msgid "Modpacks"
+msgstr "Moddpaket"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:170
+msgid "Datapacks"
+msgstr "Datapaket"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:241
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:405
+msgid "Search mods…"
+msgstr "Sök moddar…"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:249
+msgid "Filters"
+msgstr "Filter"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:262
+msgid "Any category"
+msgstr "Alla kategorier"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:263
+msgid "Optimization"
+msgstr "Optimering"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:264
+msgid "Utility"
+msgstr "Verktyg"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:265
+msgid "Technology"
+msgstr "Teknik"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:266
+msgid "Adventure"
+msgstr "Äventyr"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:267
+msgid "Decoration"
+msgstr "Dekoration"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:268
+msgid "Magic"
+msgstr "Magi"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:269
+msgid "Storage"
+msgstr "Lagring"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:270
+msgid "Worldgen"
+msgstr "Världsgenerering"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:271
+msgid "Library"
+msgstr "Bibliotek"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:274
+msgid "Relevance"
+msgstr "Relevans"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:275
+msgid "Downloads"
+msgstr "Hämtningar"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:276
+msgid "Follows"
+msgstr "Följare"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:277
+msgid "Newest"
+msgstr "Nyast"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:278
+msgid "Recently updated"
+msgstr "Senast uppdaterade"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:325
+msgid "Type"
+msgstr "Typ"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:330
+msgid "Category"
+msgstr "Kategori"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:335
+msgid "Sort by"
+msgstr "Sortera efter"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:399
+msgid "Search modpacks…"
+msgstr "Sök moddpaket…"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:401
+msgid "Search datapacks…"
+msgstr "Sök datapaket…"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:403
+msgid "Search plugins…"
+msgstr "Sök insticksprogram…"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:460
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:466
+msgid "Tap to retry"
+msgstr "Tryck för att försöka igen"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:475
+msgid "Couldn't load more results"
+msgstr "Kunde inte läsa in fler resultat"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:527
+msgid "Could not fetch Modrinth results."
+msgstr "Kunde inte hämta resultat från Modrinth."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:538
+msgid "No results"
+msgstr "Inga resultat"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:602
+#, python-brace-format
+msgid "Showing first {count} results"
+msgstr "Visar de första {count} resultaten"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:603
+msgid "Refine your search to see more"
+msgstr "Förfina sökningen för att se fler"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1110
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1879
+msgid "Could not read Minecraft version for this server."
+msgstr "Kunde inte läsa serverns Minecraft-version."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1115
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1884
+msgid "No compatible version"
+msgstr "Ingen kompatibel version"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1115
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1884
+msgid "No compatible server version is available."
+msgstr "Ingen kompatibel serverversion finns tillgänglig."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1123
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1892
+msgid "Installing…"
+msgstr "Installerar…"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1224
+#, python-brace-format
+msgid "Installed plugin {}"
+msgstr "Installerade insticksprogrammet {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1231
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1289
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1420
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1424
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1486
+msgid "Install failed"
+msgstr "Installationen misslyckades"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1281
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1476
+#, python-brace-format
+msgid "Installed {} required dependencies"
+msgstr "Installerade {} nödvändiga beroenden"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1282
+#, python-brace-format
+msgid "Installed datapack {}"
+msgstr "Installerade datapaketet {}"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1346
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1556
+msgid "Install required dependencies?"
+msgstr "Installera nödvändiga beroenden?"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1348
+#, python-brace-format
+msgid ""
+"This datapack requires additional dependencies:\n"
+"\n"
+"{}{}\n"
+"\n"
+"Install them as well?"
+msgstr ""
+"Datapaketet kräver ytterligare beroenden:\n"
+"\n"
+"{}{}\n"
+"\n"
+"Installera dem också?"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1394
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1428
+msgid "Installing..."
+msgstr "Installerar..."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1412
+#, python-brace-format
+msgid "Installed modpack ({} files)"
+msgstr "Installerade moddpaketet ({} filer)"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1479
+msgid "Restart the server for mod changes to apply"
+msgstr "Starta om servern för att tillämpa moddändringarna"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1558
+#, python-brace-format
+msgid ""
+"This mod requires additional dependencies:\n"
+"\n"
+"{}{}\n"
+"\n"
+"Install them as well?"
+msgstr ""
+"Modden kräver ytterligare beroenden:\n"
+"\n"
+"{}{}\n"
+"\n"
+"Installera dem också?"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1726
+msgid "Versions"
+msgstr "Versioner"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1735
+msgid "Loading versions…"
+msgstr "Läser in versioner…"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1742
+msgid "Open in Modrinth"
+msgstr "Öppna i Modrinth"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1757
+msgid "Unable to open the Modrinth page."
+msgstr "Kunde inte öppna Modrinth-sidan."
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1912
+#, python-brace-format
+msgid "{} downloads · {} follows"
+msgstr "{} hämtningar · {} följare"
+
+#: src/hosty/gtk_ui/views/files/mixins/modrinth_mixin.py:1998
+msgid "No compatible versions"
+msgstr "Inga kompatibla versioner"
+
+#. CPU Metric
+#: src/hosty/gtk_ui/views/performance_view.py:199
+msgid "CPU Usage"
+msgstr "Processoranvändning"
+
+#: src/hosty/gtk_ui/views/performance_view.py:200
+msgid "Total Usage"
+msgstr "Total användning"
+
+#. RAM Metric
+#: src/hosty/gtk_ui/views/performance_view.py:205
+msgid "Memory Usage"
+msgstr "Minnesanvändning"
+
+#: src/hosty/gtk_ui/views/performance_view.py:206
+msgid "Allocated RAM Consumed"
+msgstr "Använt tilldelat RAM"
+
+#. TPS Metric
+#: src/hosty/gtk_ui/views/performance_view.py:211
+msgid "Ticks Per Second"
+msgstr "Tick per sekund"
+
+#: src/hosty/gtk_ui/views/performance_view.py:212
+msgid "Server Ticks"
+msgstr "Servertick"
+
+#. Process Info group
+#: src/hosty/gtk_ui/views/performance_view.py:217
+msgid "Process Information"
+msgstr "Processinformation"
+
+#: src/hosty/gtk_ui/views/performance_view.py:218
+msgid "Process ID"
+msgstr "Process-ID"
+
+#: src/hosty/gtk_ui/views/performance_view.py:223
+msgid "Uptime"
+msgstr "Drifttid"
+
+#: src/hosty/gtk_ui/views/performance_view.py:228
+msgid "RAM Allocation"
+msgstr "RAM-tilldelning"
+
+#: src/hosty/gtk_ui/views/performance_view.py:375
+#, python-brace-format
+msgid "{}h {}m {}s"
+msgstr "{} h {} min {} s"
+
+#: src/hosty/gtk_ui/views/properties_view.py:91
+msgid "Start on Launch"
+msgstr "Starta vid programstart"
+
+#: src/hosty/gtk_ui/views/properties_view.py:92
+msgid "Start this server automatically when Hosty opens"
+msgstr "Starta servern automatiskt när Hosty öppnas"
+
+#: src/hosty/gtk_ui/views/properties_view.py:96
+msgid "Minecraft Version"
+msgstr "Minecraft-version"
+
+#: src/hosty/gtk_ui/views/properties_view.py:102
+#: src/hosty/gtk_ui/views/properties_view.py:512
+msgid "Upgrade server version"
+msgstr "Uppgradera serverversion"
+
+#: src/hosty/gtk_ui/views/properties_view.py:108
+msgid "Message of the Day"
+msgstr "Dagens meddelande"
+
+#: src/hosty/gtk_ui/views/properties_view.py:108
+msgid "a hosty server"
+msgstr "en Hosty-server"
+
+#: src/hosty/gtk_ui/views/properties_view.py:110
+msgid "Max Players"
+msgstr "Maximalt antal spelare"
+
+#: src/hosty/gtk_ui/views/properties_view.py:120
+msgid "Default Gamemode"
+msgstr "Standardspelläge"
+
+#: src/hosty/gtk_ui/views/properties_view.py:135
+msgid "Allocated RAM (MB)"
+msgstr "Tilldelat RAM (MB)"
+
+#. Translators: {min_mb} and {max_mb} are numbers, e.g. "Range 512 to 16384."
+#: src/hosty/gtk_ui/views/properties_view.py:140
+#, python-brace-format
+msgid "Megabytes for the Java heap. Range {min_mb} to {max_mb}."
+msgstr "Megabyte för Javas heapminne. Intervall {min_mb} till {max_mb}."
+
+#. ===== Java Runtime Group =====
+#: src/hosty/gtk_ui/views/properties_view.py:146
+#: src/hosty/gtk_ui/views/properties_view.py:581
+msgid "Java Runtime"
+msgstr "Java-körmiljö"
+
+#: src/hosty/gtk_ui/views/properties_view.py:157
+msgid "JVM Arguments"
+msgstr "JVM-argument"
+
+#: src/hosty/gtk_ui/views/properties_view.py:159
+msgid "Additional arguments passed to the JVM (e.g. -XX:+UseG1GC)"
+msgstr "Ytterligare argument som skickas till JVM (t.ex. -XX:+UseG1GC)"
+
+#: src/hosty/gtk_ui/views/properties_view.py:164
+msgid "Apply recommended Paper flags"
+msgstr "Tillämpa rekommenderade Paper-flaggor"
+
+#: src/hosty/gtk_ui/views/properties_view.py:165
+msgid "Aikar's optimized flags for better performance"
+msgstr "Aikars optimerade flaggor för bättre prestanda"
+
+#. level-type is now read-only in the World Manager
+#: src/hosty/gtk_ui/views/properties_view.py:179
+msgid "View Distance"
+msgstr "Siktavstånd"
+
+#: src/hosty/gtk_ui/views/properties_view.py:181
+msgid "Simulation Distance"
+msgstr "Simuleringsavstånd"
+
+#: src/hosty/gtk_ui/views/properties_view.py:184
+msgid "Spawn Protection Radius"
+msgstr "Radie för spawnskydd"
+
+#: src/hosty/gtk_ui/views/properties_view.py:187
+msgid "Max World Size"
+msgstr "Maximal världsstorlek"
+
+#. ===== Network Group =====
+#: src/hosty/gtk_ui/views/properties_view.py:193
+msgid "Network"
+msgstr "Nätverk"
+
+#: src/hosty/gtk_ui/views/properties_view.py:195
+msgid "Enable Query"
+msgstr "Aktivera Query"
+
+#: src/hosty/gtk_ui/views/properties_view.py:202
+msgid "PvP"
+msgstr "PvP"
+
+#: src/hosty/gtk_ui/views/properties_view.py:203
+msgid "Allow Flight"
+msgstr "Tillåt flygning"
+
+#: src/hosty/gtk_ui/views/properties_view.py:205
+msgid "Keep Inventory"
+msgstr "Behåll föremål"
+
+#. ===== Advanced Group =====
+#: src/hosty/gtk_ui/views/properties_view.py:211
+msgid "Advanced"
+msgstr "Avancerat"
+
+#: src/hosty/gtk_ui/views/properties_view.py:214
+msgid "Command Blocks"
+msgstr "Kommandoblock"
+
+#: src/hosty/gtk_ui/views/properties_view.py:216
+msgid "Allow Nether"
+msgstr "Tillåt Nether"
+
+#: src/hosty/gtk_ui/views/properties_view.py:218
+msgid "Online Mode"
+msgstr "Onlineläge"
+
+#: src/hosty/gtk_ui/views/properties_view.py:251
+#, python-brace-format
+msgid "Install Java {}?"
+msgstr "Installera Java {}?"
+
+#: src/hosty/gtk_ui/views/properties_view.py:252
+#, python-brace-format
+msgid ""
+"Java {} is not installed yet. It will be downloaded automatically when the "
+"server starts."
+msgstr ""
+"Java {} är ännu inte installerat. Det hämtas automatiskt när servern startar."
+
+#: src/hosty/gtk_ui/views/properties_view.py:256
+msgid "Install on Start"
+msgstr "Installera vid start"
+
+#: src/hosty/gtk_ui/views/properties_view.py:257
+msgid "Install Now"
+msgstr "Installera nu"
+
+#: src/hosty/gtk_ui/views/properties_view.py:279
+#, python-brace-format
+msgid "Java {} installed"
+msgstr "Java {} installerades"
+
+#: src/hosty/gtk_ui/views/properties_view.py:281
+#, python-brace-format
+msgid "Failed to download Java {}"
+msgstr "Kunde inte hämta Java {}"
+
+#: src/hosty/gtk_ui/views/properties_view.py:287
+#, python-brace-format
+msgid "Downloading Java {}..."
+msgstr "Hämtar Java {}..."
+
+#: src/hosty/gtk_ui/views/properties_view.py:301
+msgid "Recommended flags already applied"
+msgstr "Rekommenderade flaggor har redan tillämpats"
+
+#: src/hosty/gtk_ui/views/properties_view.py:372
+msgid "Property updated"
+msgstr "Egenskapen uppdaterades"
+
+#: src/hosty/gtk_ui/views/properties_view.py:510
+msgid "Minecraft and loader updates available"
+msgstr "Uppdateringar för Minecraft och laddaren finns"
+
+#: src/hosty/gtk_ui/views/properties_view.py:514
+msgid "Update loader version"
+msgstr "Uppdatera laddarversion"
+
+#: src/hosty/gtk_ui/views/properties_view.py:516
+#: src/hosty/gtk_ui/views/properties_view.py:861
+msgid "No updates available"
+msgstr "Inga uppdateringar tillgängliga"
+
+#: src/hosty/gtk_ui/views/properties_view.py:525
+msgid "Select a server first"
+msgstr "Välj en server först"
+
+#: src/hosty/gtk_ui/views/properties_view.py:529
+msgid "Update Version"
+msgstr "Uppdatera version"
+
+#: src/hosty/gtk_ui/views/properties_view.py:556
+msgid "The mod loader can't be changed after creation"
+msgstr "Moddladdaren kan inte ändras efter att servern skapats"
+
+#: src/hosty/gtk_ui/views/properties_view.py:569
+msgid "The base platform can't be changed after creation"
+msgstr "Grundplattformen kan inte ändras efter att servern skapats"
+
+#: src/hosty/gtk_ui/views/properties_view.py:592
+msgid "Mod Compatibility"
+msgstr "Moddkompatibilitet"
+
+#: src/hosty/gtk_ui/views/properties_view.py:599
+#: src/hosty/gtk_ui/views/properties_view.py:953
+msgid "Updating Server"
+msgstr "Uppdaterar server"
+
+#: src/hosty/gtk_ui/views/properties_view.py:619
+msgid "Select a Minecraft version"
+msgstr "Välj en Minecraft-version"
+
+#: src/hosty/gtk_ui/views/properties_view.py:726
+msgid "No newer builds available"
+msgstr "Inga nyare byggen tillgängliga"
+
+#: src/hosty/gtk_ui/views/properties_view.py:882
+msgid "Checking installed mods and datapacks..."
+msgstr "Kontrollerar installerade moddar och datapaket..."
+
+#: src/hosty/gtk_ui/views/properties_view.py:907
+msgid "Compatible and Will Be Updated"
+msgstr "Kompatibla och uppdateras"
+
+#: src/hosty/gtk_ui/views/properties_view.py:914
+msgid "No tracked compatible items found"
+msgstr "Inga spårade kompatibla objekt hittades"
+
+#: src/hosty/gtk_ui/views/properties_view.py:917
+msgid "Incompatible and Will Be Disabled"
+msgstr "Inkompatibla och inaktiveras"
+
+#: src/hosty/gtk_ui/views/properties_view.py:924
+msgid "No incompatible items found"
+msgstr "Inga inkompatibla objekt hittades"
+
+#: src/hosty/gtk_ui/views/properties_view.py:933
+msgid "Could Not Check"
+msgstr "Kunde inte kontrollera"
+
+#: src/hosty/gtk_ui/views/properties_view.py:1165
+msgid "Disable Online Mode?"
+msgstr "Inaktivera onlineläget?"
+
+#: src/hosty/gtk_ui/views/properties_view.py:1167
+msgid ""
+"With online mode disabled, anyone can join your server without a Minecraft "
+"account. This makes your server vulnerable to unauthorized access.\n"
+"\n"
+"Only disable this for LAN parties or testing."
+msgstr ""
+"När onlineläget är inaktiverat kan vem som helst gå med på servern utan ett "
+"Minecraft-konto. Det gör servern sårbar för obehörig åtkomst.\n"
+"\n"
+"Inaktivera detta endast för LAN-träffar eller testning."
+
+#: src/hosty/gtk_ui/views/properties_view.py:1174
+msgid "Disable"
+msgstr "Inaktivera"
+
+#: src/hosty/gtk_ui/views/properties_view.py:1182
+msgid "Online mode disabled"
+msgstr "Onlineläget inaktiverades"
+
+#: src/hosty/gtk_ui/views/server_detail.py:61
+msgid "Server Detail"
+msgstr "Serverinformation"
+
+#: src/hosty/gtk_ui/views/server_detail.py:75
+msgid "Server"
+msgstr "Server"
+
+#: src/hosty/gtk_ui/views/server_detail.py:92
+msgid "Console"
+msgstr "Konsol"
+
+#: src/hosty/gtk_ui/views/server_detail.py:94
+msgid "Connect"
+msgstr "Anslut"
+
+#: src/hosty/gtk_ui/views/server_detail.py:95
+msgid "Monitor"
+msgstr "Övervaka"
+
+#: src/hosty/gtk_ui/views/server_detail.py:96
+msgid "Properties"
+msgstr "Egenskaper"
+
+#: src/hosty/gtk_ui/views/server_detail.py:311
+#: src/hosty/gtk_ui/views/server_detail.py:459
+msgid "Starting"
+msgstr "Startar"
+
+#: src/hosty/gtk_ui/views/server_detail.py:316
+msgid "Wait for the server to finish starting"
+msgstr "Vänta tills servern har startat"
+
+#: src/hosty/gtk_ui/views/server_detail.py:320
+msgid "Stopping"
+msgstr "Stoppar"
+
+#: src/hosty/gtk_ui/views/server_detail.py:325
+msgid "Wait for the server to finish stopping"
+msgstr "Vänta tills servern har stoppats"
+
+#: src/hosty/gtk_ui/views/server_detail.py:341
+msgid "Plugins are currently installing/updating"
+msgstr "Insticksprogram installeras eller uppdateras"
+
+#: src/hosty/gtk_ui/views/server_detail.py:343
+msgid "Mods are currently installing/updating"
+msgstr "Moddar installeras eller uppdateras"
+
+#: src/hosty/gtk_ui/views/server_detail.py:392
+#: src/hosty/gtk_ui/views/server_detail.py:417
+msgid "another server"
+msgstr "en annan server"
+
+#: src/hosty/gtk_ui/views/server_detail.py:423
+#, python-brace-format
+msgid "{} Port In Use"
+msgstr "{}-porten används redan"
+
+#: src/hosty/gtk_ui/views/server_detail.py:425
+#, python-brace-format
+msgid ""
+"{} port {} is already in use by {}. A server is already running on this "
+"port.\n"
+"\n"
+"To change the port, open the {} tunnel management dialog in Connect view and "
+"edit the local port."
+msgstr ""
+"{}-porten {} används redan av {}. En server körs redan på porten.\n"
+"\n"
+"Ändra porten genom att öppna tunnelhanteringen för {} i vyn Anslut och "
+"redigera den lokala porten."
+
+#: src/hosty/gtk_ui/views/server_detail.py:482
+msgid ""
+"Plugins are currently being installed or updated. Please wait for the "
+"operation to finish."
+msgstr ""
+"Insticksprogram installeras eller uppdateras just nu. Vänta tills åtgärden "
+"är klar."
+
+#: src/hosty/gtk_ui/views/server_detail.py:485
+msgid ""
+"Mods are currently being installed or updated. Please wait for the operation "
+"to finish."
+msgstr ""
+"Moddar installeras eller uppdateras just nu. Vänta tills åtgärden är klar."
+
+#: src/hosty/gtk_ui/views/server_detail.py:486
+msgid "Cannot Start Server"
+msgstr "Kan inte starta servern"
+
+#: src/hosty/gtk_ui/views/server_detail.py:491
+msgid "Java Download Failed"
+msgstr "Hämtningen av Java misslyckades"
+
+#: src/hosty/gtk_ui/views/server_detail.py:492
+msgid "The required Java runtime could not be downloaded."
+msgstr "Den nödvändiga Java-körmiljön kunde inte hämtas."
+
+#: src/hosty/gtk_ui/views/server_detail.py:500
+msgid "Server Still Stopping"
+msgstr "Servern håller fortfarande på att stoppas"
+
+#: src/hosty/gtk_ui/views/server_detail.py:501
+msgid ""
+"The previous stop is taking unusually long. Wait a moment and try starting "
+"again."
+msgstr ""
+"Det föregående stoppet tar ovanligt lång tid. Vänta en stund och försök "
+"sedan starta igen."
+
+#: src/hosty/gtk_ui/views/sidebar.py:173
+msgid "Create new server"
+msgstr "Skapa ny server"
+
+#: src/hosty/gtk_ui/views/sidebar.py:180
+msgid "Servers"
+msgstr "Servrar"
+
+#: src/hosty/gtk_ui/views/sidebar.py:186
+msgid "Main menu"
+msgstr "Huvudmeny"
+
+#: src/hosty/gtk_ui/views/sidebar.py:200
+msgid "Preferences"
+msgstr "Inställningar"
+
+#: src/hosty/gtk_ui/views/sidebar.py:201
+msgid "Keyboard Shortcuts"
+msgstr "Kortkommandon"
+
+#: src/hosty/gtk_ui/views/sidebar.py:202
+msgid "About Hosty"
+msgstr "Om Hosty"
+
+#: src/hosty/gtk_ui/views/sidebar.py:364
+msgid "Move up"
+msgstr "Flytta upp"
+
+#: src/hosty/gtk_ui/views/sidebar.py:365
+msgid "Move down"
+msgstr "Flytta ned"
+
+#: src/hosty/gtk_ui/views/sidebar.py:366
+msgid "Change Icon"
+msgstr "Ändra ikon"
+
+#: src/hosty/gtk_ui/views/sidebar.py:367
+msgid "Rename…"
+msgstr "Byt namn…"
+
+#: src/hosty/gtk_ui/views/welcome_view.py:47
+msgid "Welcome to Hosty"
+msgstr "Välkommen till Hosty"
+
+#: src/hosty/gtk_ui/views/welcome_view.py:52
+msgid ""
+"Create and manage your Minecraft servers\n"
+"with an easy-to-use interface."
+msgstr ""
+"Skapa och hantera dina Minecraft-servrar\n"
+"med ett lättanvänt gränssnitt."
+
+#: src/hosty/gtk_ui/widgets/theme_selector.py:65
+msgid "Follow System Style"
+msgstr "Följ systemets utseende"
+
+#: src/hosty/gtk_ui/widgets/theme_selector.py:67
+msgid "Follow system style"
+msgstr "Följ systemets utseende"
+
+#: src/hosty/gtk_ui/widgets/theme_selector.py:79
+msgid "Light Style"
+msgstr "Ljust utseende"
+
+#: src/hosty/gtk_ui/widgets/theme_selector.py:81
+msgid "Light style"
+msgstr "Ljust utseende"
+
+#: src/hosty/gtk_ui/widgets/theme_selector.py:93
+msgid "Dark Style"
+msgstr "Mörkt utseende"
+
+#: src/hosty/gtk_ui/widgets/theme_selector.py:95
+msgid "Dark style"
+msgstr "Mörkt utseende"
+
+#: src/hosty/shared/backend/download_manager.py:644
+msgid "Using cached installer"
+msgstr "Använder cachad installerare"
+
+#: src/hosty/shared/backend/download_manager.py:669
+#, python-brace-format
+msgid "Downloading installer... {:.0f} KB"
+msgstr "Hämtar installerare... {:.0f} KB"
+
+#: src/hosty/shared/backend/download_manager.py:677
+msgid "Installer downloaded"
+msgstr "Installeraren hämtades"
+
+#: src/hosty/shared/backend/download_manager.py:733
+#: src/hosty/shared/backend/download_manager.py:734
+msgid "server.jar already present"
+msgstr "server.jar finns redan"
+
+#: src/hosty/shared/backend/download_manager.py:741
+#, python-brace-format
+msgid "Fetching MC {} metadata..."
+msgstr "Hämtar metadata för MC {}..."
+
+#: src/hosty/shared/backend/download_manager.py:745
+#, python-brace-format
+msgid "Minecraft version {} not found in Mojang manifest"
+msgstr "Minecraft-version {} hittades inte i Mojangs manifest"
+
+#: src/hosty/shared/backend/download_manager.py:749
+msgid "Reading version details..."
+msgstr "Läser versionsinformation..."
+
+#: src/hosty/shared/backend/download_manager.py:759
+#, python-brace-format
+msgid "No server download available for MC {}"
+msgstr "Ingen serverhämtning tillgänglig för MC {}"
+
+#: src/hosty/shared/backend/download_manager.py:765
+msgid "server.jar URL not found in version metadata"
+msgstr "URL för server.jar saknas i versionsmetadata"
+
+#: src/hosty/shared/backend/download_manager.py:769
+msgid "Downloading server.jar..."
+msgstr "Hämtar server.jar..."
+
+#: src/hosty/shared/backend/download_manager.py:790
+#, python-brace-format
+msgid "Downloading server.jar... {:.1f}/{:.1f} MB"
+msgstr "Hämtar server.jar... {:.1f}/{:.1f} MB"
+
+#: src/hosty/shared/backend/download_manager.py:795
+msgid "Downloaded server.jar is invalid or corrupted; please retry"
+msgstr "Hämtad server.jar är ogiltig eller skadad. Försök igen."
+
+#: src/hosty/shared/backend/download_manager.py:798
+msgid "server.jar downloaded"
+msgstr "server.jar hämtades"
+
+#: src/hosty/shared/backend/download_manager.py:800
+msgid "server.jar downloaded successfully"
+msgstr "server.jar hämtades utan problem"
+
+#: src/hosty/shared/backend/download_manager.py:874
+msgid "Installing Paper server..."
+msgstr "Installerar Paper-server..."
+
+#: src/hosty/shared/backend/download_manager.py:879
+msgid "Paper server jar is missing or corrupted"
+msgstr "Paper-serverns JAR-fil saknas eller är skadad"
+
+#: src/hosty/shared/backend/download_manager.py:882
+#: src/hosty/shared/backend/download_manager.py:923
+#: src/hosty/shared/backend/download_manager.py:995
+#: src/hosty/shared/backend/download_manager.py:1078
+#, python-brace-format
+msgid "Installation error: {}"
+msgstr "Installationsfel: {}"
+
+#: src/hosty/shared/backend/download_manager.py:885
+msgid "Paper server installed successfully"
+msgstr "Paper-servern installerades"
+
+#: src/hosty/shared/backend/download_manager.py:886
+#: src/hosty/shared/backend/download_manager.py:927
+#: src/hosty/shared/backend/download_manager.py:985
+#: src/hosty/shared/backend/download_manager.py:1068
+msgid "Installation successful"
+msgstr "Installationen lyckades"
+
+#: src/hosty/shared/backend/download_manager.py:915
+msgid "Installing Arclight server..."
+msgstr "Installerar Arclight-server..."
+
+#: src/hosty/shared/backend/download_manager.py:920
+msgid "Arclight server jar is missing or corrupted"
+msgstr "Arclight-serverns JAR-fil saknas eller är skadad"
+
+#: src/hosty/shared/backend/download_manager.py:926
+msgid "Arclight server installed successfully"
+msgstr "Arclight-servern installerades"
+
+#: src/hosty/shared/backend/download_manager.py:965
+#, python-brace-format
+msgid "Installing {} server for MC {}..."
+msgstr "Installerar {}-server för MC {}..."
+
+#: src/hosty/shared/backend/download_manager.py:984
+#, python-brace-format
+msgid "{} server installed successfully"
+msgstr "{}-servern installerades"
+
+#: src/hosty/shared/backend/download_manager.py:987
+msgid "Installation completed but no run script was found"
+msgstr "Installationen slutfördes men inget startskript hittades"
+
+#: src/hosty/shared/backend/download_manager.py:989
+#: src/hosty/shared/backend/download_manager.py:1072
+msgid "Unknown error"
+msgstr "Okänt fel"
+
+#: src/hosty/shared/backend/download_manager.py:990
+#: src/hosty/shared/backend/download_manager.py:1073
+#, python-brace-format
+msgid "Installation failed: {}"
+msgstr "Installationen misslyckades: {}"
+
+#: src/hosty/shared/backend/download_manager.py:993
+msgid "Installation timed out (15 minutes)"
+msgstr "Tidsgränsen för installationen överskreds (15 minuter)"
+
+#: src/hosty/shared/backend/download_manager.py:1025
+#, python-brace-format
+msgid "Installer file not found at {} - please retry creation"
+msgstr "Installationsfilen hittades inte på {}. Försök skapa servern igen."
+
+#: src/hosty/shared/backend/download_manager.py:1031
+msgid ""
+"Installer file is invalid or corrupted (not a JAR); please retry creation"
+msgstr ""
+"Installationsfilen är ogiltig eller skadad (inte en JAR-fil). Försök skapa "
+"servern igen."
+
+#: src/hosty/shared/backend/download_manager.py:1050
+#, python-brace-format
+msgid "Installing Fabric server for MC {}..."
+msgstr "Installerar Fabric-server för MC {}..."
+
+#: src/hosty/shared/backend/download_manager.py:1067
+msgid "Fabric server installed successfully"
+msgstr "Fabric-servern installerades"
+
+#: src/hosty/shared/backend/download_manager.py:1070
+msgid "Installation completed but fabric-server-launch.jar not found"
+msgstr "Installationen slutfördes men fabric-server-launch.jar hittades inte"
+
+#: src/hosty/shared/backend/download_manager.py:1076
+msgid "Installation timed out (5 minutes)"
+msgstr "Tidsgränsen för installationen överskreds (5 minuter)"
+
+#: src/hosty/shared/backend/java_manager.py:80
+msgid "rate limited by Adoptium/GitHub, please retry in a moment"
+msgstr "För många förfrågningar till Adoptium/GitHub. Försök igen om en stund."
+
+#: src/hosty/shared/backend/java_manager.py:82
+#, python-brace-format
+msgid "Adoptium/GitHub is temporarily unavailable (HTTP {})"
+msgstr "Adoptium/GitHub är tillfälligt otillgängligt (HTTP {})"
+
+#: src/hosty/shared/backend/java_manager.py:84
+#, python-brace-format
+msgid "network error: {}"
+msgstr "Nätverksfel: {}"
+
+#: src/hosty/shared/backend/java_manager.py:204
+#, python-brace-format
+msgid "Java {} download already in progress"
+msgstr "Hämtning av Java {} pågår redan"
+
+#: src/hosty/shared/backend/java_manager.py:234
+#, python-brace-format
+msgid "Downloading JRE {}..."
+msgstr "Hämtar JRE {}..."
+
+#: src/hosty/shared/backend/java_manager.py:262
+#, python-brace-format
+msgid "Downloading JRE {}... {:.1f}/{:.1f} MB"
+msgstr "Hämtar JRE {}... {:.1f}/{:.1f} MB"
+
+#: src/hosty/shared/backend/java_manager.py:291
+msgid "downloaded archive is invalid or corrupted"
+msgstr "Det hämtade arkivet är ogiltigt eller skadat"
+
+#: src/hosty/shared/backend/java_manager.py:294
+#, python-brace-format
+msgid "Extracting JRE {}..."
+msgstr "Extraherar JRE {}..."
+
+#: src/hosty/shared/backend/java_manager.py:320
+#, python-brace-format
+msgid "JRE {} extraction failed: java binary not found"
+msgstr "Extraheringen av JRE {} misslyckades: Java-programmet hittades inte"
+
+#: src/hosty/shared/backend/java_manager.py:328
+#, python-brace-format
+msgid "JRE {} installed but failed verification; please retry"
+msgstr "JRE {} installerades men verifieringen misslyckades. Försök igen."
+
+#: src/hosty/shared/backend/java_manager.py:331
+#, python-brace-format
+msgid "JRE {} ready"
+msgstr "JRE {} är redo"
+
+#: src/hosty/shared/backend/java_manager.py:333
+#, python-brace-format
+msgid "JRE {} installed successfully"
+msgstr "JRE {} installerades"
+
+#: src/hosty/shared/backend/java_manager.py:346
+#, python-brace-format
+msgid ""
+"Adoptium has no JRE for Java {} (HTTP 404). Check your internet or try a "
+"different Java version."
+msgstr ""
+"Adoptium har ingen JRE för Java {} (HTTP 404). Kontrollera "
+"internetanslutningen eller försök med en annan Java-version."
+
+#: src/hosty/shared/backend/java_manager.py:353
+#, python-brace-format
+msgid "Failed to download JRE {}: {}"
+msgstr "Kunde inte hämta JRE {}: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:343
+msgid "Invalid playit API response"
+msgstr "Ogiltigt svar från Playit-API:t"
+
+#: src/hosty/shared/backend/playit_manager.py:477
+msgid "Release assets unavailable"
+msgstr "Versionsfilerna är inte tillgängliga"
+
+#: src/hosty/shared/backend/playit_manager.py:481
+msgid "No compatible playit build found for this platform"
+msgstr "Ingen kompatibel Playit-version hittades för den här plattformen"
+
+#: src/hosty/shared/backend/playit_manager.py:485
+msgid "Download URL missing"
+msgstr "Hämtningsadressen saknas"
+
+#: src/hosty/shared/backend/playit_manager.py:492
+msgid "Downloaded playit agent is invalid or corrupted; please retry"
+msgstr "Den hämtade Playit-agenten är ogiltig eller skadad. Försök igen."
+
+#: src/hosty/shared/backend/playit_manager.py:630
+msgid "Missing playit setup code"
+msgstr "Konfigurationskoden för Playit saknas"
+
+#: src/hosty/shared/backend/playit_manager.py:634
+#: src/hosty/shared/backend/playit_manager.py:732
+#: src/hosty/shared/backend/playit_manager.py:1290
+#: src/hosty/shared/backend/playit_manager.py:1412
+msgid "playit binary not found"
+msgstr "Playit-programfilen hittades inte"
+
+#: src/hosty/shared/backend/playit_manager.py:655
+#, python-brace-format
+msgid "Failed to reach playit link service: {}"
+msgstr "Kunde inte nå Playits länktjänst: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:661
+#, python-brace-format
+msgid "Link service returned invalid JSON (HTTP {}): {}"
+msgstr "Länktjänsten returnerade ogiltig JSON (HTTP {}): {}"
+
+#: src/hosty/shared/backend/playit_manager.py:665
+#, python-brace-format
+msgid "Link service returned HTTP {}: {}"
+msgstr "Länktjänsten returnerade HTTP {}: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:673
+#, python-brace-format
+msgid "Link service did not return a key: {}"
+msgstr "Länktjänsten returnerade ingen nyckel: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:676
+msgid "Failed to write playit.toml"
+msgstr "Kunde inte skriva playit.toml"
+
+#: src/hosty/shared/backend/playit_manager.py:684
+msgid "playit account linked"
+msgstr "Playit-kontot länkades"
+
+#: src/hosty/shared/backend/playit_manager.py:689
+msgid ""
+"playit rejected the linked key (InvalidAgentKey). Please generate a new "
+"setup code and try again"
+msgstr ""
+"Playit avvisade den länkade nyckeln (InvalidAgentKey). Generera en ny "
+"konfigurationskod och försök igen."
+
+#: src/hosty/shared/backend/playit_manager.py:692
+msgid "playit account linked (API sync pending)"
+msgstr "Playit-kontot länkades (API-synkronisering väntar)"
+
+#: src/hosty/shared/backend/playit_manager.py:699
+#, python-brace-format
+msgid "Agent restart failed: {}"
+msgstr "Omstart av agenten misslyckades: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:705
+msgid "not linked"
+msgstr "inte länkad"
+
+#: src/hosty/shared/backend/playit_manager.py:708
+msgid "linked"
+msgstr "länkad"
+
+#: src/hosty/shared/backend/playit_manager.py:710
+#: src/hosty/shared/backend/playit_manager.py:1315
+#: src/hosty/shared/backend/playit_manager.py:1433
+msgid "unknown error"
+msgstr "okänt fel"
+
+#: src/hosty/shared/backend/playit_manager.py:713
+msgid "linked key is invalid and was cleared"
+msgstr "Den länkade nyckeln är ogiltig och rensades"
+
+#: src/hosty/shared/backend/playit_manager.py:738
+msgid "playit secret key not found"
+msgstr "Playits hemliga nyckel hittades inte"
+
+#: src/hosty/shared/backend/playit_manager.py:750
+msgid "agents/rundata did not include agent_id"
+msgstr "agents/rundata innehöll inte agent_id"
+
+#: src/hosty/shared/backend/playit_manager.py:960
+#: src/hosty/shared/backend/playit_manager.py:1026
+#: src/hosty/shared/backend/playit_manager.py:1097
+#, python-brace-format
+msgid ""
+"This account cannot create more than {count} tunnel. You can increase your "
+"limit here: {url}"
+msgid_plural ""
+"This account cannot create more than {count} tunnels. You can increase your "
+"limit here: {url}"
+msgstr[0] ""
+"Det här kontot kan inte skapa fler än {count} tunnel. Du kan höja gränsen "
+"här: {url}"
+msgstr[1] ""
+"Det här kontot kan inte skapa fler än {count} tunnlar. Du kan höja gränsen "
+"här: {url}"
+
+#: src/hosty/shared/backend/playit_manager.py:1271
+msgid "playit is already running for this server"
+msgstr "Playit körs redan för den här servern"
+
+#: src/hosty/shared/backend/playit_manager.py:1280
+msgid "playit agent is running"
+msgstr "Playit-agenten körs"
+
+#: src/hosty/shared/backend/playit_manager.py:1287
+#: src/hosty/shared/backend/playit_manager.py:1409
+#, python-brace-format
+msgid "playit install failed: {}"
+msgstr "Playit-installationen misslyckades: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:1299
+#: src/hosty/shared/backend/playit_manager.py:1421
+#, python-brace-format
+msgid "Failed to install playit {}: {}"
+msgstr "Kunde inte installera Playit {}: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:1309
+#: src/hosty/shared/backend/playit_manager.py:1430
+msgid "playit is not linked yet"
+msgstr "Playit har inte länkats ännu"
+
+#: src/hosty/shared/backend/playit_manager.py:1312
+msgid "playit setup is required"
+msgstr "Playit måste konfigureras"
+
+#: src/hosty/shared/backend/playit_manager.py:1321
+msgid "playit key invalid, setup is required"
+msgstr "Ogiltig Playit-nyckel. Konfiguration krävs"
+
+#: src/hosty/shared/backend/playit_manager.py:1322
+#: src/hosty/shared/backend/playit_manager.py:1436
+msgid "linked playit key is invalid; run setup again"
+msgstr "Den länkade Playit-nyckeln är ogiltig. Kör konfigurationen igen."
+
+#: src/hosty/shared/backend/playit_manager.py:1323
+#: src/hosty/shared/backend/playit_manager.py:1437
+#, python-brace-format
+msgid "failed to initialize playit API session: {}"
+msgstr "Kunde inte initiera Playit-API-sessionen: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:1334
+msgid "failed to start playit agent"
+msgstr "Kunde inte starta Playit-agenten"
+
+#: src/hosty/shared/backend/playit_manager.py:1345
+msgid "playit started"
+msgstr "Playit startades"
+
+#: src/hosty/shared/backend/playit_manager.py:1379
+msgid "failed to allocate a new playit tunnel"
+msgstr "Kunde inte tilldela en ny Playit-tunnel"
+
+#: src/hosty/shared/backend/playit_manager.py:1392
+msgid "playit tunnel domain regenerated"
+msgstr "Playit-tunnelns domän genererades på nytt"
+
+#: src/hosty/shared/backend/playit_manager.py:1393
+msgid "playit tunnel created for this server"
+msgstr "Playit-tunnel skapad för den här servern"
+
+#: src/hosty/shared/backend/playit_manager.py:1620
+msgid ""
+"Replaced the legacy voice tunnel but failed to create a raw replacement. "
+"Delete an unused tunnel in the dashboard and try again."
+msgstr ""
+"Den äldre rösttunneln ersattes, men en ny tunnel av typen raw kunde inte "
+"skapas. Ta bort en oanvänd tunnel i panelen och försök igen."
+
+#: src/hosty/shared/backend/playit_manager.py:1644
+msgid ""
+"Replaced the legacy Bedrock tunnel but failed to create a NetherNet "
+"replacement. Delete an unused tunnel in the dashboard and try again."
+msgstr ""
+"Den äldre Bedrock-tunneln ersattes, men en NetherNet-tunnel kunde inte "
+"skapas. Ta bort en oanvänd tunnel i panelen och försök igen."
+
+#: src/hosty/shared/backend/playit_manager.py:1779
+#, python-brace-format
+msgid "Could not point the {} tunnel at local port {}"
+msgstr "Kunde inte rikta {}-tunneln mot den lokala porten {}"
+
+#: src/hosty/shared/backend/playit_manager.py:1829
+#: src/hosty/shared/backend/playit_manager.py:1964
+#: src/hosty/shared/backend/playit_manager.py:2083
+msgid "Voice Chat"
+msgstr "Röstchatt"
+
+#: src/hosty/shared/backend/playit_manager.py:1834
+#: src/hosty/shared/backend/playit_manager.py:1839
+#: src/hosty/shared/backend/playit_manager.py:1967
+#: src/hosty/shared/backend/playit_manager.py:2086
+msgid "Bedrock"
+msgstr "Bedrock"
+
+#: src/hosty/shared/backend/playit_manager.py:1839
+#: src/hosty/shared/backend/playit_manager.py:1967
+#: src/hosty/shared/backend/playit_manager.py:2086
+msgid "Java"
+msgstr "Java"
+
+#: src/hosty/shared/backend/playit_manager.py:1855
+#, python-brace-format
+msgid "failed to allocate a {} playit tunnel"
+msgstr "Kunde inte tilldela en {}-tunnel i Playit"
+
+#: src/hosty/shared/backend/playit_manager.py:1877
+#, python-brace-format
+msgid "{} tunnel ready: {}"
+msgstr "{}-tunneln är redo: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:1878
+#, python-brace-format
+msgid "{} tunnel created on {} port {}"
+msgstr "{}-tunnel skapad på {}-port {}"
+
+#: src/hosty/shared/backend/playit_manager.py:1995
+#, python-brace-format
+msgid "Could not remove the old {} tunnel ({}). It was kept."
+msgstr "Kunde inte ta bort den gamla {}-tunneln ({}). Den behölls."
+
+#: src/hosty/shared/backend/playit_manager.py:2020
+#, python-brace-format
+msgid ""
+"Old tunnel removed but still at {} of {} tunnels. Delete an unused tunnel in "
+"the dashboard and try again."
+msgstr ""
+"Den gamla tunneln togs bort men antalet är fortfarande {} av {}. Ta bort en "
+"oanvänd tunnel i panelen och försök igen."
+
+#: src/hosty/shared/backend/playit_manager.py:2040
+#, python-brace-format
+msgid "{} tunnel domain regenerated: {}"
+msgstr "{}-tunnelns domän genererades på nytt: {}"
+
+#: src/hosty/shared/backend/playit_manager.py:2042
+#, python-brace-format
+msgid "{} tunnel domain regenerated"
+msgstr "{}-tunnelns domän genererades på nytt"
+
+#: src/hosty/shared/backend/playit_manager.py:2090
+#, python-brace-format
+msgid "No {} tunnel found"
+msgstr "Ingen {}-tunnel hittades"
+
+#: src/hosty/shared/backend/playit_manager.py:2104
+#, python-brace-format
+msgid "Failed to delete {} tunnel"
+msgstr "Kunde inte ta bort {}-tunneln"
+
+#: src/hosty/shared/backend/playit_manager.py:2121
+#, python-brace-format
+msgid "{} tunnel deleted"
+msgstr "{}-tunneln togs bort"
+
+#: src/hosty/shared/backend/playit_manager.py:2126
+msgid "no tunnels to delete"
+msgstr "inga tunnlar att ta bort"
+
+#. Translators: {port} is a port number, e.g. 25565
+#: src/hosty/shared/backend/playit_manager.py:2150
+#, python-brace-format
+msgid "Failed to delete tunnels for port {port}."
+msgstr "Kunde inte ta bort tunnlar för port {port}."
+
+#: src/hosty/shared/backend/playit_manager.py:2154
+#, python-brace-format
+msgid "Deleted {count} tunnel for port {port}."
+msgid_plural "Deleted {count} tunnels for port {port}."
+msgstr[0] "Tog bort {count} tunnel för port {port}."
+msgstr[1] "Tog bort {count} tunnlar för port {port}."
+
+#: src/hosty/shared/backend/playit_manager.py:3406
+msgid "playit is not running for this server"
+msgstr "Playit körs inte för den här servern"
+
+#: src/hosty/shared/backend/playit_manager.py:3414
+msgid "playit stopped for this server"
+msgstr "Playit stoppades för den här servern"
+
+#: src/hosty/shared/backend/playit_manager.py:3423
+#: src/hosty/shared/backend/playit_manager.py:3453
+msgid "playit is not running"
+msgstr "Playit körs inte"
+
+#: src/hosty/shared/backend/playit_manager.py:3443
+msgid "playit stopped"
+msgstr "Playit stoppades"
+
+#: src/hosty/shared/backend/playit_manager.py:3464
+msgid "playit is already running"
+msgstr "Playit körs redan"
+
+#: src/hosty/shared/backend/playit_manager.py:3488
+msgid "playit agent restarted"
+msgstr "Playit-agenten startades om"
+
+#: src/hosty/shared/backend/server_manager.py:48
+msgid "Unnamed Server"
+msgstr "Namnlös server"
+
+#: src/hosty/shared/backend/server_manager.py:386
+msgid "Server not found."
+msgstr "Servern hittades inte."
+
+#: src/hosty/shared/backend/server_manager.py:422
+#: src/hosty/shared/backend/server_manager.py:1689
+#: src/hosty/shared/backend/server_manager.py:2461
+#: src/hosty/shared/backend/server_manager.py:2501
+#: src/hosty/shared/backend/server_manager.py:2565
+#: src/hosty/shared/backend/server_manager.py:2602
+#: src/hosty/shared/backend/server_manager.py:2647
+#: src/hosty/shared/backend/server_manager.py:2752
+msgid "Server not found"
+msgstr "Servern hittades inte"
+
+#: src/hosty/shared/backend/server_manager.py:426
+msgid "Cannot update version while server is running"
+msgstr "Kan inte uppdatera versionen medan servern körs"
+
+#: src/hosty/shared/backend/server_manager.py:431
+msgid "Minecraft version is required"
+msgstr "Minecraft-version krävs"
+
+#: src/hosty/shared/backend/server_manager.py:433
+msgid "Already up to date"
+msgstr "Redan aktuell"
+
+#: src/hosty/shared/backend/server_manager.py:454
+msgid "Selected loader version is older than the installed version"
+msgstr "Den valda laddarversionen är äldre än den installerade"
+
+#: src/hosty/shared/backend/server_manager.py:468
+msgid "Creating full backup"
+msgstr "Skapar fullständig säkerhetskopia"
+
+#: src/hosty/shared/backend/server_manager.py:471
+#, python-brace-format
+msgid "Could not create full backup before updating: {}"
+msgstr "Kunde inte skapa en fullständig säkerhetskopia före uppdateringen: {}"
+
+#: src/hosty/shared/backend/server_manager.py:479
+#, python-brace-format
+msgid "Failed to download Java {}: {}"
+msgstr "Kunde inte hämta Java {}: {}"
+
+#: src/hosty/shared/backend/server_manager.py:481
+#, python-brace-format
+msgid "Downloading {} installer"
+msgstr "Hämtar installeraren för {}"
+
+#: src/hosty/shared/backend/server_manager.py:502
+#: src/hosty/shared/backend/server_manager.py:511
+#, python-brace-format
+msgid "Downloading Minecraft {} server"
+msgstr "Hämtar Minecraft {}-server"
+
+#: src/hosty/shared/backend/server_manager.py:514
+#, python-brace-format
+msgid "Installing {} server"
+msgstr "Installerar {}-server"
+
+#: src/hosty/shared/backend/server_manager.py:528
+msgid "Checking installed content compatibility"
+msgstr "Kontrollerar kompatibiliteten hos installerat innehåll"
+
+#: src/hosty/shared/backend/server_manager.py:531
+msgid "Updating compatible mods and datapacks"
+msgstr "Uppdaterar kompatibla moddar och datapaket"
+
+#: src/hosty/shared/backend/server_manager.py:534
+msgid "Moving incompatible files aside"
+msgstr "Flyttar undan inkompatibla filer"
+
+#: src/hosty/shared/backend/server_manager.py:546
+msgid "Server runtime updated"
+msgstr "Serverns körmiljö uppdaterades"
+
+#. Translators: {mc_version} is a version number, e.g. "1.21"
+#: src/hosty/shared/backend/server_manager.py:552
+#, python-brace-format
+msgid "Updated to Minecraft {mc_version}."
+msgstr "Uppdaterade till Minecraft {mc_version}."
+
+#. Translators: {loader} and {version} are names, e.g. "Fabric" and "0.16.9"
+#: src/hosty/shared/backend/server_manager.py:555
+#, python-brace-format
+msgid "Updated {loader} to {version}."
+msgstr "Uppdaterade {loader} till {version}."
+
+#: src/hosty/shared/backend/server_manager.py:557
+msgid "Server runtime updated."
+msgstr "Serverns körmiljö uppdaterades."
+
+#: src/hosty/shared/backend/server_manager.py:560
+#, python-brace-format
+msgid "{count} compatible file updated."
+msgid_plural "{count} compatible files updated."
+msgstr[0] "{count} kompatibel fil uppdaterades."
+msgstr[1] "{count} kompatibla filer uppdaterades."
+
+#: src/hosty/shared/backend/server_manager.py:568
+#, python-brace-format
+msgid "{count} incompatible file disabled."
+msgid_plural "{count} incompatible files disabled."
+msgstr[0] "{count} inkompatibel fil inaktiverades."
+msgstr[1] "{count} inkompatibla filer inaktiverades."
+
+#: src/hosty/shared/backend/server_manager.py:576
+#, python-brace-format
+msgid "{count} compatible update failed."
+msgid_plural "{count} compatible updates failed."
+msgstr[0] "En kompatibel uppdatering misslyckades: {count}."
+msgstr[1] "Kompatibla uppdateringar som misslyckades: {count}."
+
+#: src/hosty/shared/backend/server_manager.py:884
+#, python-brace-format
+msgid "No Modrinth {} release for Minecraft {}"
+msgstr "Ingen {}-version för Minecraft {} på Modrinth"
+
+#: src/hosty/shared/backend/server_manager.py:1704
+msgid "Unknown disabled item type"
+msgstr "Okänd typ av inaktiverat objekt"
+
+#: src/hosty/shared/backend/server_manager.py:1732
+msgid "Disabled item not found"
+msgstr "Det inaktiverade objektet hittades inte"
+
+#. Translators: number of deleted files, e.g. "1 disabled file", "3 disabled files"
+#: src/hosty/shared/backend/server_manager.py:1751
+#, python-brace-format
+msgid "Deleted {count} disabled file."
+msgid_plural "Deleted {count} disabled files."
+msgstr[0] "Tog bort {count} inaktiverad fil."
+msgstr[1] "Tog bort {count} inaktiverade filer."
+
+#: src/hosty/shared/backend/server_manager.py:1755
+msgid "Removed disabled item record."
+msgstr "Posten för det inaktiverade objektet togs bort."
+
+#: src/hosty/shared/backend/server_manager.py:2509
+msgid "Selected world folder does not exist"
+msgstr "Den valda världsmappen finns inte"
+
+#: src/hosty/shared/backend/server_manager.py:2511
+msgid "Selected folder does not look like a Minecraft world"
+msgstr "Den valda mappen verkar inte vara en Minecraft-värld"
+
+#: src/hosty/shared/backend/server_manager.py:2526
+msgid "Copied world is missing level.dat"
+msgstr "Den kopierade världen saknar level.dat"
+
+#: src/hosty/shared/backend/server_manager.py:2571
+msgid "World folder does not exist"
+msgstr "Världsmappen finns inte"
+
+#: src/hosty/shared/backend/server_manager.py:2576
+msgid "World folder is outside this server"
+msgstr "Världsmappen ligger utanför den här servern"
+
+#: src/hosty/shared/backend/server_manager.py:2610
+#: src/hosty/shared/backend/server_manager.py:2655
+#: src/hosty/shared/backend/server_manager.py:2760
+msgid "Server directory does not exist"
+msgstr "Serverkatalogen finns inte"
+
+#: src/hosty/shared/backend/server_manager.py:2614
+msgid "No world folder found"
+msgstr "Ingen världsmapp hittades"
+
+#: src/hosty/shared/backend/server_manager.py:2763
+msgid "Backup file not found"
+msgstr "Säkerhetskopian hittades inte"
+
+#: src/hosty/shared/backend/server_manager.py:2774
+#: src/hosty/shared/backend/server_manager.py:2776
+msgid "Backup archive contains invalid paths."
+msgstr "Säkerhetskopians arkiv innehåller ogiltiga sökvägar."
+
+#: src/hosty/shared/backend/server_manager.py:2799
+msgid "This backup does not contain any world data."
+msgstr "Säkerhetskopian innehåller inga världsdata."
+
+#: src/hosty/shared/backend/server_manager.py:2834
+msgid "Restored."
+msgstr "Återställd."
+
+#: src/hosty/shared/utils/constants.py:121
+msgid "Fabric"
+msgstr "Fabric"
+
+#: src/hosty/shared/utils/constants.py:122
+msgid "NeoForge"
+msgstr "NeoForge"
+
+#: src/hosty/shared/utils/constants.py:123
+msgid "Forge"
+msgstr "Forge"
+
+#: src/hosty/shared/utils/constants.py:124
+msgid "Paper"
+msgstr "Paper"
+
+#: src/hosty/shared/utils/constants.py:125
+msgid "Arclight"
+msgstr "Arclight"
+
+#: src/hosty/shared/utils/constants.py:323
+msgid "Default"
+msgstr "Standard"
+
+#: src/hosty/shared/utils/constants.py:324
+msgid "Flat"
+msgstr "Platt"
+
+#: src/hosty/shared/utils/constants.py:325
+msgid "Large Biomes"
+msgstr "Stora biom"
+
+#: src/hosty/shared/utils/constants.py:326
+msgid "Amplified"
+msgstr "Förstärkt"
+
+#: src/hosty/shared/utils/constants.py:327
+msgid "Single Biome"
+msgstr "En enda biom"
+
+#: data/io.github.sugarycandybar.Hosty.desktop.in:4
+msgid "Minecraft server manager"
+msgstr "Hanterare för Minecraft-servrar"
+
+#: data/io.github.sugarycandybar.Hosty.desktop.in:9
+msgid "minecraft;server;fabric;neoforge;forge;paper;mods;plugins;modrinth;java;hosting;multiplayer;mc;"
+msgstr ""
+"minecraft;server;fabric;neoforge;forge;paper;moddar;insticksprogram;modrinth;java;värdskap;flerspelare;mc;"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:5
+msgid "Host Minecraft servers"
+msgstr "Var värd för Minecraft-servrar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:9
+msgid "Sugarycandybar"
+msgstr "Sugarycandybar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:13
+msgid ""
+"Hosty simplifies the process of creating and managing Minecraft servers on "
+"Linux. It removes technical barriers by automating the installation of "
+"necessary server files and handling the required Java runtimes for you."
+msgstr ""
+"Hosty förenklar skapandet och hanteringen av Minecraft-servrar på Linux. "
+"Programmet automatiserar installationen av nödvändiga serverfiler och "
+"hanterar de Java-körmiljöer som behövs."
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:19
+msgid "Built-in Modrinth browser for easy discovery and mod installation"
+msgstr "Inbyggd Modrinth-bläddrare för att enkelt hitta och installera moddar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:20
+msgid "Integrated Playit support for hosting without manual port forwarding"
+msgstr ""
+"Integrerat Playit-stöd för att vara värd utan manuell portvidarebefordran"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:21
+msgid ""
+"Graphical interface for viewing performance and editing server properties"
+msgstr ""
+"Grafiskt gränssnitt för att visa prestanda och redigera serveregenskaper"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:22
+msgid "Dedicated tools to create and restore server backups"
+msgstr "Särskilda verktyg för att skapa och återställa serversäkerhetskopior"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:30
+msgid "minecraft"
+msgstr "minecraft"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:31
+msgid "server"
+msgstr "server"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:32
+msgid "fabric"
+msgstr "fabric"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:33
+msgid "neoforge"
+msgstr "neoforge"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:34
+msgid "forge"
+msgstr "forge"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:35
+msgid "paper"
+msgstr "paper"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:36
+msgid "mods"
+msgstr "moddar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:37
+msgid "plugins"
+msgstr "insticksprogram"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:38
+msgid "modrinth"
+msgstr "modrinth"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:39
+msgid "java"
+msgstr "java"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:40
+msgid "hosting"
+msgstr "värdskap"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:41
+msgid "multiplayer"
+msgstr "flerspelare"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:42
+msgid "mc"
+msgstr "mc"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:63
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:94
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:103
+msgid "Features and improvements:"
+msgstr "Funktioner och förbättringar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:65
+msgid "Added Arclight server support"
+msgstr "Stöd för Arclight-servrar lades till"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:66
+msgid "UI improvements in connect and mod management"
+msgstr "Förbättrat gränssnitt för anslutningar och moddkontroll"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:67
+msgid "Faster startup and mod downloads"
+msgstr "Snabbare start och hämtning av moddar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:69
+msgid "Bug fixes:"
+msgstr "Felrättningar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:71
+msgid "Fixed updating servers that use modpacks"
+msgstr "Rättade uppdatering av servrar som använder moddpaket"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:72
+msgid "Fixed Modrinth swipe navigation"
+msgstr "Rättade svepnavigering i Modrinth"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:78
+msgid "Bug fixes and improvements:"
+msgstr "Felrättningar och förbättringar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:80
+msgid "Fixed server icons"
+msgstr "Rättade serverikoner"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:81
+msgid "Fixed playit voicechat tunnels"
+msgstr "Rättade Playit-tunnlar för röstchatt"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:82
+msgid "Added playit tunnel counter"
+msgstr "Räknare för Playit-tunnlar lades till"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:83
+msgid "Various bug fixes"
+msgstr "Olika felrättningar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:89
+msgid "Added mobile device support"
+msgstr "Stöd för mobila enheter lades till"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:96
+msgid "Added forge, neoforge, and paper server support"
+msgstr "Stöd för Forge-, NeoForge- och Paper-servrar lades till"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:97
+msgid "Improved server performance monitoring"
+msgstr "Förbättrad övervakning av serverprestanda"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:105
+msgid "Option for remote server management"
+msgstr "Alternativ för fjärrhantering av servrar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:106
+msgid "UI improvements"
+msgstr "Förbättringar av gränssnittet"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:112
+msgid "Minor bug fixes and improvements:"
+msgstr "Mindre felrättningar och förbättringar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:114
+msgid "Added offline mode toggle"
+msgstr "Reglage för offlineläge lades till"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:115
+msgid "Fixed world importing bug"
+msgstr "Rättade ett fel vid import av världar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:116
+msgid "Autodelete backups after 30 days"
+msgstr "Automatisk borttagning av säkerhetskopior efter 30 dagar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:117
+msgid "Added java version selection and JVM arguments"
+msgstr "Val av Java-version och JVM-argument lades till"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:126
+msgid "Install and manage mods"
+msgstr "Installera och hantera moddar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:130
+msgid "Share local servers"
+msgstr "Dela lokala servrar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:134
+msgid "Server console and logs"
+msgstr "Serverkonsol och loggar"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:138
+msgid "Edit server properties"
+msgstr "Redigera serveregenskaper"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:142
+msgid "Create and restore backups"
+msgstr "Skapa och återställ säkerhetskopior"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:146
+msgid "Manage world files and backups"
+msgstr "Hantera världsfiler och säkerhetskopior"
+
+#: data/io.github.sugarycandybar.Hosty.metainfo.xml.in:150
+msgid "Monitor server performance"
+msgstr "Övervaka serverprestanda"
